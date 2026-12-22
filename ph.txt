@@ -1,0 +1,2915 @@
+Bonjour à tous|大家好|打招呼與道別
+Bonsoir tout le monde|大家晚安（晚上見面時）|打招呼與道別
+Bonne nuit|晚安（睡前）|打招呼與道別
+Bonne journée|祝你有美好的一天|打招呼與道別
+Bonne soirée|祝你有美好的夜晚|打招呼與道別
+Bon après-midi|祝你下午愉快|打招呼與道別
+Bonne fin de journée|祝你接下來的一天愉快|打招呼與道別
+Bon week-end|週末愉快|打招呼與道別
+Bonne semaine|祝你一週順利|打招呼與道別
+Comment ça va ?|你好嗎？|打招呼與道別
+Comment allez-vous ?|您好嗎？|打招呼與道別
+Ça va bien, merci|我很好，謝謝|打招呼與道別
+Ça va, et toi ?|還不錯，你呢？|打招呼與道別
+Pas mal, merci|還不錯，謝謝|打招呼與道別
+Comme ci, comme ça|馬馬虎虎|打招呼與道別
+Quoi de neuf ?|有什麼新鮮事嗎？|打招呼與道別
+Rien de spécial|沒什麼特別的|打招呼與道別
+Ça roule ?|一切順利嗎？（口語）|打招呼與道別
+Tout va bien|一切都好|打招呼與道別
+Ça fait longtemps !|好久不見！|打招呼與道別
+Ça fait longtemps qu'on ne s'est pas vus|我們好久沒見面了|打招呼與道別
+À bientôt|下次見|打招呼與道別
+À tout à l'heure|待會見|打招呼與道別
+À tout de suite|馬上見|打招呼與道別
+À plus tard|晚點見|打招呼與道別
+À plus !|回頭見！（口語）|打招呼與道別
+À demain|明天見|打招呼與道別
+À ce soir|今晚見|打招呼與道別
+À lundi|星期一見|打招呼與道別
+À la semaine prochaine|下週見|打招呼與道別
+À la prochaine|下次見|打招呼與道別
+Salut, ça va ?|嗨，你好嗎？|打招呼與道別
+Soyez le bienvenu|歡迎您（對男性）|打招呼與道別
+Bienvenue chez nous|歡迎來我們家|打招呼與道別
+Bienvenue en France|歡迎來到法國|打招呼與道別
+Enchanté de faire votre connaissance|很高興認識您（男性說）|打招呼與道別
+Enchantée de faire votre connaissance|很高興認識您（女性說）|打招呼與道別
+Ravi de vous rencontrer|很高興見到您（男性說）|打招呼與道別
+Ravi de te revoir|很高興再見到你（男性說）|打招呼與道別
+Prends soin de toi|好好照顧自己|打招呼與道別
+Prenez soin de vous|請您保重|打招呼與道別
+Passe le bonjour à ta mère|代我向你媽媽問好|打招呼與道別
+Donne-moi de tes nouvelles|記得跟我說說你的近況|打招呼與道別
+On reste en contact|我們保持聯絡|打招呼與道別
+Je dois y aller|我得走了|打招呼與道別
+Je m'en vais|我要走了|打招呼與道別
+Bonne route|一路順風（開車上路）|打招呼與道別
+Bon voyage|旅途愉快|打招呼與道別
+Bon retour|祝你回程平安|打招呼與道別
+Je m'appelle Marie|我叫瑪麗|自我介紹
+Comment tu t'appelles ?|你叫什麼名字？|自我介紹
+Comment vous appelez-vous ?|您叫什麼名字？|自我介紹
+Quel est votre nom ?|您貴姓大名？|自我介紹
+Quel est ton prénom ?|你的名字是什麼？|自我介紹
+Je me présente|我來自我介紹|自我介紹
+Permettez-moi de me présenter|請容我自我介紹|自我介紹
+Je viens de Taïwan|我來自台灣|自我介紹
+Je suis taïwanais|我是台灣人（男性）|自我介紹
+Je suis taïwanaise|我是台灣人（女性）|自我介紹
+D'où venez-vous ?|您從哪裡來？|自我介紹
+Tu viens d'où ?|你從哪裡來？|自我介紹
+J'habite à Kaohsiung|我住在高雄|自我介紹
+J'habite dans le sud de Taïwan|我住在台灣南部|自我介紹
+Où habitez-vous ?|您住在哪裡？|自我介紹
+Quel âge as-tu ?|你幾歲？|自我介紹
+Quel âge avez-vous ?|您幾歲？|自我介紹
+J'ai vingt ans|我二十歲|自我介紹
+Je suis né en 2005|我在2005年出生（男性）|自我介紹
+Je suis née à Paris|我在巴黎出生（女性）|自我介紹
+Quelle est votre nationalité ?|您是哪國人？|自我介紹
+Je suis étudiant en français|我是法文系學生（男性）|自我介紹
+J'apprends le français depuis deux ans|我學法文兩年了|自我介紹
+Je parle un peu français|我會說一點法文|自我介紹
+Je parle chinois et anglais|我會說中文和英文|自我介紹
+Quelles langues parlez-vous ?|您會說哪些語言？|自我介紹
+Qu'est-ce que vous faites dans la vie ?|您從事什麼工作？|自我介紹
+Tu fais quoi dans la vie ?|你是做什麼的？（口語）|自我介紹
+Je travaille dans une banque|我在銀行上班|自我介紹
+Je suis célibataire|我單身|自我介紹
+Je suis marié|我已婚（男性）|自我介紹
+Je suis mariée|我已婚（女性）|自我介紹
+J'ai deux frères et une sœur|我有兩個兄弟和一個姊妹|自我介紹
+Je suis fils unique|我是獨子|自我介紹
+Je suis fille unique|我是獨生女|自我介紹
+Vous avez des enfants ?|您有小孩嗎？|自我介紹
+Quel est ton numéro de téléphone ?|你的電話號碼是幾號？|自我介紹
+Quelle est votre adresse ?|您的地址是什麼？|自我介紹
+Je te présente mon ami Paul|我跟你介紹我的朋友保羅|自我介紹
+Voici ma famille|這是我的家人|自我介紹
+On peut se tutoyer ?|我們可以用「你」相稱嗎？|自我介紹
+Vous pouvez me tutoyer|您可以用「你」稱呼我|自我介紹
+S'il te plaît|請；麻煩你|禮貌用語
+Merci beaucoup|非常謝謝|禮貌用語
+Merci bien|多謝|禮貌用語
+Merci infiniment|萬分感謝|禮貌用語
+Mille mercis|千謝萬謝|禮貌用語
+Merci d'avance|先謝謝了|禮貌用語
+Merci de votre aide|謝謝您的幫忙|禮貌用語
+Merci pour tout|謝謝你所做的一切|禮貌用語
+Merci quand même|還是謝謝你|禮貌用語
+Je vous remercie|我感謝您|禮貌用語
+Je te remercie de ton aide|謝謝你的幫忙|禮貌用語
+C'est très gentil de votre part|您人真好|禮貌用語
+C'est gentil à toi|你真好|禮貌用語
+Je vous en prie|不客氣；請便|禮貌用語
+Je t'en prie|不客氣；請便|禮貌用語
+Il n'y a pas de quoi|不用謝|禮貌用語
+Avec plaisir|很樂意|禮貌用語
+C'est tout naturel|這是應該的|禮貌用語
+C'est la moindre des choses|這是最起碼的|禮貌用語
+Excusez-moi|不好意思；打擾一下|禮貌用語
+Excuse-moi|不好意思；抱歉|禮貌用語
+Excusez-moi de vous déranger|抱歉打擾您|禮貌用語
+Je suis désolé|我很抱歉（男性說）|禮貌用語
+Je suis désolée|我很抱歉（女性說）|禮貌用語
+Je suis vraiment désolé|我真的很抱歉|禮貌用語
+Désolé du retard|抱歉遲到了|禮貌用語
+Désolé pour hier|昨天的事很抱歉|禮貌用語
+Je vous demande pardon|請您原諒|禮貌用語
+Toutes mes excuses|致上我所有的歉意|禮貌用語
+Veuillez m'excuser|請您見諒|禮貌用語
+Je ne l'ai pas fait exprès|我不是故意的|禮貌用語
+C'est de ma faute|是我的錯|禮貌用語
+Ce n'est pas grave|沒關係|禮貌用語
+Ce n'est rien|沒什麼|禮貌用語
+Pas de souci|沒問題；別擔心|禮貌用語
+Pas de problème|沒問題|禮貌用語
+Ne vous inquiétez pas|您別擔心|禮貌用語
+Ne t'en fais pas|你別操心|禮貌用語
+Ne t'inquiète pas|你別擔心|禮貌用語
+Il n'y a pas de mal|沒關係；沒事|禮貌用語
+Après vous|您先請|禮貌用語
+Allez-y, je vous en prie|您請便|禮貌用語
+Puis-je vous aider ?|需要我幫您嗎？|禮貌用語
+Je peux t'aider ?|要我幫你嗎？|禮貌用語
+Pourriez-vous m'aider ?|您可以幫我嗎？|禮貌用語
+Tu peux me donner un coup de main ?|你可以幫我一下嗎？|禮貌用語
+J'aurais besoin d'un renseignement|我想打聽一件事|禮貌用語
+Pourriez-vous me rendre un service ?|您可以幫我一個忙嗎？|禮貌用語
+Est-ce que je peux vous poser une question ?|我可以問您一個問題嗎？|禮貌用語
+Si ça ne vous dérange pas|如果不麻煩您的話|禮貌用語
+Si cela vous convient|如果您方便的話|禮貌用語
+Faites comme chez vous|請當作自己家|禮貌用語
+Fais comme chez toi|把這當自己家|禮貌用語
+Asseyez-vous, je vous prie|請坐|禮貌用語
+Entrez, je vous en prie|請進|禮貌用語
+Un instant, s'il vous plaît|請稍等|禮貌用語
+Attendez un moment|請等一下|禮貌用語
+Veuillez patienter|請耐心等候|禮貌用語
+Toutes mes félicitations|致上我所有的祝賀|祝福與節慶
+Joyeux anniversaire !|生日快樂！|祝福與節慶
+Bonne année !|新年快樂！|祝福與節慶
+Bonne année et bonne santé|新年快樂，身體健康|祝福與節慶
+Joyeux Noël !|聖誕快樂！|祝福與節慶
+Joyeuses fêtes !|佳節愉快！|祝福與節慶
+Bonnes fêtes de fin d'année|歲末佳節愉快|祝福與節慶
+Joyeuses Pâques !|復活節快樂！|祝福與節慶
+Bonne fête !|節日快樂！|祝福與節慶
+Bonne Saint-Valentin !|情人節快樂！|祝福與節慶
+Meilleurs vœux|致上最好的祝福|祝福與節慶
+Tous mes vœux de bonheur|祝你們幸福美滿|祝福與節慶
+Je te souhaite bonne chance|祝你好運|祝福與節慶
+Bonne chance !|祝你好運！|祝福與節慶
+Bon courage !|加油！|祝福與節慶
+Bonne continuation !|祝你接下來一切順利！|祝福與節慶
+Bonne réussite !|祝你成功！|祝福與節慶
+Bon appétit !|請慢用！|祝福與節慶
+Bonnes vacances !|假期愉快！|祝福與節慶
+Bon séjour !|祝你旅居愉快！|祝福與節慶
+Bon travail !|工作順利！|祝福與節慶
+Bon rétablissement !|早日康復！|祝福與節慶
+Amusez-vous bien !|玩得開心！|祝福與節慶
+Amuse-toi bien !|好好玩！|祝福與節慶
+Repose-toi bien|好好休息|祝福與節慶
+Dors bien|睡個好覺|祝福與節慶
+Fais de beaux rêves|祝你有個好夢|祝福與節慶
+À votre santé !|祝您健康！（乾杯）|祝福與節慶
+À la tienne !|敬你！（乾杯）|祝福與節慶
+À tes souhaits !|保重！（對方打噴嚏時）|祝福與節慶
+À vos souhaits !|保重！（對方打噴嚏時，敬語）|祝福與節慶
+Mes sincères condoléances|謹致哀悼|祝福與節慶
+Je croise les doigts pour toi|我為你祈禱好運|祝福與節慶
+fêter Noël en famille|和家人一起過聖誕節|祝福與節慶
+souffler les bougies|吹蠟燭|祝福與節慶
+faire la fête|開派對；狂歡|祝福與節慶
+faire le pont|連假中間補休，把假期連起來|祝福與節慶
+Je ne comprends pas|我不懂|聽不懂與溝通
+Je n'ai pas compris|我剛才沒聽懂|聽不懂與溝通
+Vous comprenez ?|您懂嗎？|聽不懂與溝通
+Tu as compris ?|你聽懂了嗎？|聽不懂與溝通
+Pouvez-vous répéter, s'il vous plaît ?|可以請您再說一次嗎？|聽不懂與溝通
+Pouvez-vous parler plus lentement ?|您可以說慢一點嗎？|聽不懂與溝通
+Parlez moins vite, s'il vous plaît|請說慢一點|聽不懂與溝通
+Parlez plus fort, s'il vous plaît|請說大聲一點|聽不懂與溝通
+Qu'est-ce que ça veut dire ?|這是什麼意思？|聽不懂與溝通
+Que signifie ce mot ?|這個字是什麼意思？|聽不懂與溝通
+Comment dit-on ça en français ?|這個用法文怎麼說？|聽不懂與溝通
+Comment ça s'écrit ?|這個怎麼寫？|聽不懂與溝通
+Comment ça se prononce ?|這個怎麼發音？|聽不懂與溝通
+Pouvez-vous l'épeler ?|您可以拼出來嗎？|聽不懂與溝通
+Pouvez-vous l'écrire ?|您可以把它寫下來嗎？|聽不懂與溝通
+Parlez-vous anglais ?|您會說英文嗎？|聽不懂與溝通
+Je ne parle pas bien français|我法文說得不好|聽不懂與溝通
+Mon français n'est pas très bon|我的法文不太好|聽不懂與溝通
+Vous parlez très bien français|您法文說得很好|聽不懂與溝通
+J'ai oublié le mot|我忘了那個字|聽不懂與溝通
+Je l'ai sur le bout de la langue|話到嘴邊卻想不起來|聽不懂與溝通
+Je ne trouve pas mes mots|我不知道該怎麼表達|聽不懂與溝通
+Je cherche mes mots|我在想該怎麼說|聽不懂與溝通
+Je veux dire que|我的意思是|聽不懂與溝通
+Qu'est-ce que tu veux dire ?|你是什麼意思？|聽不懂與溝通
+autrement dit|換句話說|聽不懂與溝通
+en d'autres termes|換言之|聽不懂與溝通
+si j'ai bien compris|如果我沒理解錯的話|聽不懂與溝通
+Tu vois ce que je veux dire ?|你懂我的意思嗎？|聽不懂與溝通
+Je vois|我明白了|聽不懂與溝通
+D'accord, j'ai compris|好的，我懂了|聽不懂與溝通
+Ça y est, j'ai compris|好了，我懂了|聽不懂與溝通
+Il y a un malentendu|有誤會|聽不懂與溝通
+C'est un malentendu|這是個誤會|聽不懂與溝通
+Vous m'entendez ?|您聽得到我嗎？|聽不懂與溝通
+Je t'écoute|我在聽，你說|聽不懂與溝通
+Je n'en ai aucune idée|我完全不知道|聽不懂與溝通
+Je ne sais pas|我不知道|聽不懂與溝通
+Je n'en sais rien|我一無所知|聽不懂與溝通
+Aucune idée|不知道|聽不懂與溝通
+Je sais bien|我很清楚|聽不懂與溝通
+Comme tu le sais|如你所知|聽不懂與溝通
+Comme vous le savez|如您所知|聽不懂與溝通
+Corrigez-moi si je me trompe|如果我錯了請糾正我|聽不懂與溝通
+Ça n'a pas de sens|這沒有道理|聽不懂與溝通
+Ça n'a rien à voir|這毫不相干|聽不懂與溝通
+De quoi parles-tu ?|你在說什麼？|聽不懂與溝通
+De quoi s'agit-il ?|是關於什麼事？|聽不懂與溝通
+Il s'agit de ton avenir|這關係到你的未來|聽不懂與溝通
+changer de sujet|換話題|聽不懂與溝通
+Revenons à nos moutons|言歸正傳|聽不懂與溝通
+Qu'est-ce que c'est ?|這是什麼？|疑問句
+C'est quoi ?|這是什麼？（口語）|疑問句
+Qui est-ce ?|這是誰？|疑問句
+C'est qui ?|這是誰？（口語）|疑問句
+Qu'est-ce qui se passe ?|發生什麼事了？|疑問句
+Que se passe-t-il ?|發生什麼事？|疑問句
+Qu'est-ce qu'il y a ?|怎麼了？|疑問句
+Qu'est-ce que tu as ?|你怎麼了？|疑問句
+Qu'est-ce qui ne va pas ?|哪裡不對勁？|疑問句
+Qu'est-ce qui t'arrive ?|你怎麼啦？|疑問句
+Qu'est-ce que tu fais ?|你在做什麼？|疑問句
+Que faites-vous ?|您在做什麼？|疑問句
+Où est-ce ?|在哪裡？|疑問句
+Où sont les toilettes ?|廁所在哪裡？|疑問句
+Où vas-tu ?|你要去哪裡？|疑問句
+Tu es où ?|你在哪裡？（口語）|疑問句
+Quand est-ce que tu arrives ?|你什麼時候到？|疑問句
+Depuis quand ?|從什麼時候開始？|疑問句
+Jusqu'à quand ?|到什麼時候為止？|疑問句
+Depuis combien de temps ?|有多久了？|疑問句
+Combien de temps ça prend ?|這要花多少時間？|疑問句
+Pourquoi pas ?|有何不可？|疑問句
+Pourquoi tu dis ça ?|你為什麼這樣說？|疑問句
+Pour quoi faire ?|要做什麼用？|疑問句
+Comment faire ?|該怎麼做？|疑問句
+Comment ça marche ?|這怎麼運作？|疑問句
+Comment ça se fait ?|怎麼會這樣？|疑問句
+Comment ça s'est passé ?|事情進行得如何？|疑問句
+C'est combien ?|多少錢？|疑問句
+Combien ça coûte ?|這個多少錢？|疑問句
+Combien êtes-vous ?|你們有幾位？|疑問句
+Lequel préfères-tu ?|你比較喜歡哪一個？|疑問句
+Laquelle est à toi ?|哪一個是你的？（陰性）|疑問句
+C'est à qui ?|這是誰的？|疑問句
+À qui est ce sac ?|這個包包是誰的？|疑問句
+À qui le tour ?|輪到誰了？|疑問句
+Avec qui ?|和誰？|疑問句
+Pour qui ?|給誰？|疑問句
+De la part de qui ?|請問您是哪位？（電話中）|疑問句
+À quoi ça sert ?|這有什麼用？|疑問句
+À quoi penses-tu ?|你在想什麼？|疑問句
+À quoi bon ?|有什麼用呢？|疑問句
+Et alors ?|那又怎樣？|疑問句
+Et après ?|然後呢？|疑問句
+N'est-ce pas ?|不是嗎？|疑問句
+Ah bon ?|是喔？真的嗎？|疑問句
+C'est vrai ?|真的嗎？|疑問句
+Tu es sûr ?|你確定嗎？|疑問句
+Quoi d'autre ?|還有什麼？|疑問句
+Qui d'autre ?|還有誰？|疑問句
+Quelle est la différence ?|差別在哪裡？|疑問句
+Quel est le problème ?|問題是什麼？|疑問句
+Est-ce que c'est possible ?|這可能嗎？|疑問句
+Est-ce que je peux entrer ?|我可以進來嗎？|疑問句
+Je peux m'asseoir ici ?|我可以坐這裡嗎？|疑問句
+Ça te dit ?|你有興趣嗎？|疑問句
+Ça vous dérange si j'ouvre la fenêtre ?|您介意我開窗戶嗎？|疑問句
+Qu'en penses-tu ?|你覺得怎麼樣？|疑問句
+Qu'en pensez-vous ?|您認為如何？|疑問句
+Je suis d'accord|我同意|同意與反對
+Je suis d'accord avec toi|我同意你的看法|同意與反對
+Je suis tout à fait d'accord|我完全同意|同意與反對
+Je ne suis pas d'accord|我不同意|同意與反對
+Tout à fait|完全正確|同意與反對
+Bien sûr que oui|當然是|同意與反對
+Bien sûr que non|當然不是|同意與反對
+Absolument pas|絕對不是|同意與反對
+Pas question !|想都別想！|同意與反對
+Il n'en est pas question|這件事沒得商量|同意與反對
+Tu as raison|你說得對|同意與反對
+Vous avez raison|您說得對|同意與反對
+Tu as tort|你錯了|同意與反對
+Tu te trompes|你弄錯了|同意與反對
+C'est exact|沒錯|同意與反對
+C'est faux|這是錯的|同意與反對
+C'est ça|就是這樣|同意與反對
+En effet|確實|同意與反對
+Moi aussi|我也是|同意與反對
+Moi non plus|我也不（否定）|同意與反對
+Pas moi|我不是；我沒有|同意與反對
+Moi si|我是（反駁否定句）|同意與反對
+Mais si !|當然有！（反駁否定句）|同意與反對
+Je pense que oui|我想是的|同意與反對
+Je crois que non|我想不是|同意與反對
+J'espère que oui|希望如此|同意與反對
+J'espère que non|希望不是|同意與反對
+Peut-être bien|很可能|同意與反對
+Ça dépend|看情況|同意與反對
+Ça dépend de toi|這取決於你|同意與反對
+Ça dépend des jours|要看日子|同意與反對
+Si tu veux|如果你想要的話|同意與反對
+Comme tu veux|隨你|同意與反對
+Comme vous voulez|隨您的意思|同意與反對
+Ça marche|好，沒問題（口語）|同意與反對
+Ça me va|我可以|同意與反對
+Ça m'est égal|我無所謂|同意與反對
+Peu importe|不重要；無所謂|同意與反對
+N'importe quoi !|胡說八道！（n'importe quoi 也指「任何東西」）|同意與反對
+Tu plaisantes ?|你在開玩笑嗎？|同意與反對
+Tu rigoles !|你在說笑吧！（口語）|同意與反對
+Sans blague !|不是開玩笑吧！|同意與反對
+sans aucun doute|毫無疑問|同意與反對
+Je n'en suis pas sûr|我不確定|同意與反對
+J'en doute|我很懷疑|同意與反對
+C'est entendu|說定了|同意與反對
+Marché conclu !|成交！|同意與反對
+Non merci|不用了，謝謝|同意與反對
+Jamais de la vie !|絕不！這輩子都別想！|同意與反對
+Je suis pour|我贊成|同意與反對
+Je suis contre|我反對|同意與反對
+à mon avis|依我看|同意與反對
+selon moi|依我之見|同意與反對
+d'après moi|根據我的看法|同意與反對
+en ce qui me concerne|就我而言|同意與反對
+quant à moi|至於我|同意與反對
+de mon point de vue|從我的觀點來看|同意與反對
+Je trouve que c'est bien|我覺得這很好|同意與反對
+Je pense que tu as raison|我認為你是對的|同意與反對
+J'ai changé d'avis|我改變主意了|同意與反對
+donner son avis|發表意見|同意與反對
+être du même avis|看法相同|同意與反對
+Je suis content|我很高興（男性）|心情與感受
+Je suis contente|我很高興（女性）|心情與感受
+Je suis très heureux|我非常幸福（男性）|心情與感受
+Je suis triste|我很難過|心情與感受
+Je suis fatigué|我累了（男性）|心情與感受
+Je suis fatiguée|我累了（女性）|心情與感受
+Je suis crevé|我累死了（口語，男性）|心情與感受
+Je suis en colère|我很生氣|心情與感受
+Je suis fâché contre lui|我在生他的氣|心情與感受
+Je suis déçu|我很失望（男性）|心情與感受
+Je suis inquiet|我很擔心（男性）|心情與感受
+Je suis inquiète|我很擔心（女性）|心情與感受
+Je suis stressé|我壓力很大（男性）|心情與感受
+Je suis surpris|我很驚訝（男性）|心情與感受
+Je suis fier de toi|我以你為榮（男性說）|心情與感受
+Je suis fière de toi|我以你為榮（女性說）|心情與感受
+Je suis de bonne humeur|我心情很好|心情與感受
+Je suis de mauvaise humeur|我心情不好|心情與感受
+J'ai peur|我害怕|心情與感受
+J'ai peur des serpents|我怕蛇|心情與感受
+J'ai honte|我感到羞愧|心情與感受
+J'ai le trac|我怯場|心情與感受
+J'en ai marre|我受夠了（口語）|心情與感受
+J'en ai assez|我受夠了|心情與感受
+Je m'ennuie|我好無聊|心情與感受
+Tu me manques|我想你|心情與感受
+Vous me manquez|我想念您；我想你們|心情與感受
+Ma famille me manque|我想念家人|心情與感受
+Je t'aime|我愛你|心情與感受
+Je t'aime beaucoup|我很喜歡你|心情與感受
+Je t'aime bien|我滿喜歡你的|心情與感受
+J'ai le mal du pays|我想家|心情與感受
+avoir le cafard|心情低落|心情與感受
+avoir le moral|士氣高昂；心情好|心情與感受
+avoir le moral à zéro|情緒跌到谷底|心情與感受
+avoir le cœur brisé|心碎|心情與感受
+avoir le cœur lourd|心情沉重|心情與感受
+avoir les larmes aux yeux|眼眶含淚|心情與感受
+avoir envie de pleurer|想哭|心情與感受
+éclater en sanglots|放聲大哭|心情與感受
+éclater de rire|放聲大笑|心情與感受
+fondre en larmes|淚流滿面|心情與感受
+pleurer de joie|喜極而泣|心情與感受
+mourir de rire|笑死|心情與感受
+mourir d'ennui|無聊得要命|心情與感受
+mourir de peur|嚇得要死|心情與感受
+sauter de joie|高興得跳起來|心情與感受
+être aux anges|樂不可支|心情與感受
+être sur un petit nuage|飄飄然|心情與感受
+être au septième ciel|欣喜若狂|心情與感受
+être bien dans sa peau|自在、有自信|心情與感受
+être mal à l'aise|感到不自在|心情與感受
+être à l'aise|感到自在|心情與感受
+être hors de soi|氣得失控|心情與感受
+être à bout de nerfs|神經快崩潰|心情與感受
+être à bout|撐不下去了|心情與感受
+se mettre en colère|生氣；發火|心情與感受
+se sentir bien|感覺很好|心情與感受
+se sentir seul|感到孤單|心情與感受
+se faire du souci|擔心|心情與感受
+se faire du mauvais sang|憂心忡忡|心情與感受
+Ça me fait plaisir|這讓我很開心|心情與感受
+Ça m'énerve|這讓我很煩|心情與感受
+Ça me rend triste|這讓我難過|心情與感受
+Ça me fait peur|這讓我害怕|心情與感受
+Ça me fait rire|這讓我發笑|心情與感受
+Ça m'inquiète|這讓我擔心|心情與感受
+Ça me touche|這讓我很感動|心情與感受
+Calme-toi|冷靜一點|心情與感受
+Calmez-vous|請您冷靜|心情與感受
+Ne pleure pas|別哭|心情與感受
+N'aie pas peur|別怕|心情與感受
+Ne te fâche pas|別生氣|心情與感受
+Du calme !|安靜；冷靜！|心情與感受
+Laisse-moi tranquille|別煩我|心情與感受
+Ça ira mieux demain|明天會更好|心情與感受
+Tout ira bien|一切都會好的|心情與感受
+Ça va aller|會沒事的|心情與感受
+Ça va passer|會過去的|心情與感受
+Quel dommage !|真可惜！|心情與感受
+C'est dommage|很可惜|心情與感受
+Tant pis|算了；沒辦法|心情與感受
+Tant mieux|那就太好了|心情與感受
+Quelle surprise !|真是驚喜！|心情與感受
+Quelle chance !|真幸運！|心情與感受
+Quelle horreur !|真可怕！|心情與感受
+Quelle honte !|真丟臉！|心情與感受
+Quelle belle journée !|多美好的一天！|心情與感受
+Mon Dieu !|我的天啊！|心情與感受
+Oh là là !|哎呀！|心情與感受
+Mince alors !|哎呀，糟了！|心情與感受
+C'est génial !|太棒了！|心情與感受
+C'est super !|超棒的！|心情與感受
+C'est formidable !|了不起！|心情與感受
+C'est incroyable !|難以置信！|心情與感受
+C'est magnifique !|真美！|心情與感受
+C'est nul !|爛透了！（口語）|心情與感受
+C'est trop bien !|太讚了！（口語）|心情與感受
+C'est affreux !|太糟糕了！|心情與感受
+Je n'en reviens pas|我簡直不敢相信|心情與感受
+Je n'en crois pas mes yeux|我不敢相信自己的眼睛|心情與感受
+Ça alors !|真想不到！|心情與感受
+Pas possible !|不可能吧！|心情與感受
+avoir faim|餓|avoir 片語
+avoir soif|渴|avoir 片語
+avoir sommeil|想睡|avoir 片語
+avoir chaud|覺得熱|avoir 片語
+avoir froid|覺得冷|avoir 片語
+avoir peur de|害怕……|avoir 片語
+avoir honte de|以……為恥|avoir 片語
+avoir raison|有道理；正確|avoir 片語
+avoir tort|有錯；搞錯|avoir 片語
+avoir besoin de|需要|avoir 片語
+avoir envie de|想要|avoir 片語
+avoir l'air|看起來|avoir 片語
+avoir l'air fatigué|看起來很累|avoir 片語
+avoir l'habitude de|習慣於|avoir 片語
+avoir l'intention de|打算|avoir 片語
+avoir l'occasion de|有機會|avoir 片語
+avoir l'impression que|覺得；有……的印象|avoir 片語
+avoir l'impression de|感覺好像|avoir 片語
+avoir lieu|舉行；發生|avoir 片語
+avoir mal|疼痛|avoir 片語
+avoir mal à la tête|頭痛|avoir 片語
+avoir du mal à|很難做到|avoir 片語
+avoir hâte de|迫不及待|avoir 片語
+avoir de la chance|運氣好|avoir 片語
+avoir du succès|成功；受歡迎|avoir 片語
+avoir de l'avance|提前；領先|avoir 片語
+avoir le temps|有時間|avoir 片語
+avoir le temps de|有時間做|avoir 片語
+avoir le droit de|有權利|avoir 片語
+avoir le choix|有選擇|avoir 片語
+avoir les moyens de|有財力、能力做|avoir 片語
+avoir la flemme|懶得動（口語）|avoir 片語
+avoir la pêche|精神飽滿（口語）|avoir 片語
+avoir la trouille|害怕（口語）|avoir 片語
+avoir la gueule de bois|宿醉（口語）|avoir 片語
+avoir la langue bien pendue|能言善道|avoir 片語
+avoir la main verte|很會種植物|avoir 片語
+avoir la tête sur les épaules|頭腦清醒、穩重|avoir 片語
+avoir la tête dans les nuages|心不在焉|avoir 片語
+avoir la grosse tête|自大|avoir 片語
+avoir bon cœur|心地善良|avoir 片語
+avoir mauvais caractère|脾氣不好|avoir 片語
+avoir bonne mine|氣色好|avoir 片語
+avoir mauvaise mine|氣色差|avoir 片語
+avoir confiance en|信任|avoir 片語
+avoir confiance en soi|有自信|avoir 片語
+avoir conscience de|意識到|avoir 片語
+avoir pitié de|同情|avoir 片語
+avoir horreur de|極討厭|avoir 片語
+avoir affaire à|和……打交道|avoir 片語
+avoir recours à|求助於；訴諸|avoir 片語
+avoir rendez-vous|有約|avoir 片語
+avoir tendance à|有……的傾向|avoir 片語
+avoir quelque chose à faire|有事要做|avoir 片語
+n'avoir rien à perdre|沒什麼好失去的|avoir 片語
+avoir quelque chose en commun|有共同點|avoir 片語
+avoir un faible pour|特別偏愛|avoir 片語
+avoir un coup de foudre|一見鍾情|avoir 片語
+avoir un poil dans la main|懶惰成性|avoir 片語
+avoir un chat dans la gorge|喉嚨沙啞|avoir 片語
+avoir un trou de mémoire|一時想不起來|avoir 片語
+avoir une faim de loup|餓到不行|avoir 片語
+avoir une idée derrière la tête|別有用心|avoir 片語
+avoir une peur bleue|嚇得半死|avoir 片語
+avoir une bonne mémoire|記性好|avoir 片語
+avoir une mémoire d'éléphant|記憶力超強|avoir 片語
+avoir le bras long|人脈廣、有影響力|avoir 片語
+avoir les yeux plus gros que le ventre|眼大肚小；貪多|avoir 片語
+avoir les pieds sur terre|腳踏實地|avoir 片語
+avoir plusieurs cordes à son arc|多才多藝|avoir 片語
+avoir d'autres chats à fouetter|有更重要的事要忙|avoir 片語
+avoir du pain sur la planche|有很多工作要做|avoir 片語
+avoir le vent en poupe|一帆風順|avoir 片語
+avoir l'embarras du choix|選擇多到難以決定|avoir 片語
+avoir l'esprit ouvert|思想開放|avoir 片語
+avoir le sens de l'humour|有幽默感|avoir 片語
+avoir le sens de l'orientation|方向感好|avoir 片語
+avoir le fou rire|笑個不停|avoir 片語
+avoir le vertige|頭暈；懼高|avoir 片語
+avoir beau faire|儘管努力也徒勞|avoir 片語
+en avoir marre de|受夠了……|avoir 片語
+en avoir ras le bol|受夠了（口語）|avoir 片語
+en avoir le cœur net|弄個明白|avoir 片語
+en avoir pour son argent|物有所值|avoir 片語
+n'avoir rien à voir avec|與……毫無關係|avoir 片語
+n'avoir aucun rapport avec|與……無關|avoir 片語
+n'avoir qu'à demander|只要開口就行|avoir 片語
+être en retard|遲到|être 片語
+être en avance|提早到|être 片語
+être à l'heure|準時|être 片語
+être en train de|正在做|être 片語
+être sur le point de|正要|être 片語
+être en vacances|在度假|être 片語
+être en bonne santé|身體健康|être 片語
+être en pleine forme|精神體力很好|être 片語
+être en forme|狀態好|être 片語
+être en panne|故障|être 片語
+être en grève|罷工中|être 片語
+être en danger|處於危險|être 片語
+être en sécurité|安全|être 片語
+être en désordre|凌亂|être 片語
+être en ordre|整齊有序|être 片語
+être en ligne|在線上|être 片語
+être en couple|有伴侶|être 片語
+être en deuil|服喪|être 片語
+être en réunion|在開會|être 片語
+être en colère contre|對……生氣|être 片語
+être au courant de|知道、得知|être 片語
+être au chômage|失業|être 片語
+être au régime|在節食|être 片語
+être au bout du rouleau|精疲力盡|être 片語
+être au pied du mur|被逼到絕境|être 片語
+être au bord de la mer|在海邊|être 片語
+être à la mode|流行|être 片語
+être à la retraite|退休|être 片語
+être à l'étranger|在國外|être 片語
+être à la maison|在家|être 片語
+être à la hauteur|勝任|être 片語
+être à court d'argent|缺錢|être 片語
+être à court d'idées|沒點子了|être 片語
+être à côté de la plaque|答非所問、搞錯重點|être 片語
+être à l'ouest|恍神（口語）|être 片語
+être à quatre pattes|四肢著地|être 片語
+être à jour|最新的；跟上進度|être 片語
+être à louer|供出租|être 片語
+être à vendre|待售|être 片語
+être à plaindre|值得同情|être 片語
+être d'accord avec|同意|être 片語
+être d'origine taïwanaise|祖籍台灣|être 片語
+être de retour|回來了|être 片語
+être de garde|值班|être 片語
+être de mèche avec|與……串通|être 片語
+être de passage|路過；短暫停留|être 片語
+être dans la lune|心不在焉|être 片語
+être dans le rouge|透支、赤字|être 片語
+être dans de beaux draps|處境艱難|être 片語
+être dans le pétrin|陷入困境|être 片語
+être dans les nuages|神遊|être 片語
+ne pas être dans son assiette|身體不適、精神不佳|être 片語
+être sur la bonne voie|方向正確|être 片語
+être sur la même longueur d'onde|想法合拍|être 片語
+être sur les nerfs|神經緊繃|être 片語
+être sur son trente-et-un|盛裝打扮|être 片語
+être sous pression|處於壓力之下|être 片語
+être sous le choc|震驚|être 片語
+être sous le charme|著迷|être 片語
+être bien élevé|有教養|être 片語
+être mal élevé|沒教養|être 片語
+être doué pour|擅長|être 片語
+être bon en langues|語言很好|être 片語
+être fort en maths|數學很強|être 片語
+être censé faire|應該做|être 片語
+être prêt à|準備好|être 片語
+être fier de|以……為榮|être 片語
+être amoureux de|愛著……|être 片語
+être jaloux de|嫉妒|être 片語
+être habitué à|習慣於|être 片語
+être au bon endroit|來對地方|être 片語
+être responsable de|負責|être 片語
+être accro à|對……上癮|être 片語
+être passionné de|熱愛|être 片語
+être fou amoureux|瘋狂愛上|être 片語
+être têtu comme une mule|固執得像頭驢|être 片語
+être malin comme un singe|機靈得像猴子|être 片語
+être rusé comme un renard|狡猾如狐|être 片語
+être bavard comme une pie|話多得像喜鵲|être 片語
+être fort comme un bœuf|力大如牛|être 片語
+être doux comme un agneau|溫馴如羔羊|être 片語
+être muet comme une carpe|沉默不語|être 片語
+être sourd comme un pot|全聾|être 片語
+être haut comme trois pommes|個子矮小|être 片語
+être rouge comme une tomate|滿臉通紅|être 片語
+être trempé jusqu'aux os|濕透了|être 片語
+être né sous une bonne étoile|天生好命|être 片語
+être tiré à quatre épingles|衣著講究|être 片語
+être plein aux as|非常有錢（口語）|être 片語
+être fauché|破產、沒錢（口語）|être 片語
+être vieux jeu|老派|être 片語
+être majeur et vacciné|成年了、能自己作主|être 片語
+faire attention|注意；小心|faire 片語
+faire attention à|留意……|faire 片語
+faire la cuisine|做飯|faire 片語
+faire la vaisselle|洗碗|faire 片語
+faire le ménage|打掃|faire 片語
+faire la lessive|洗衣服|faire 片語
+faire le lit|鋪床|faire 片語
+faire les courses|買菜、採買日用品|faire 片語
+faire du shopping|逛街購物|faire 片語
+faire les magasins|逛商店|faire 片語
+faire la queue|排隊|faire 片語
+faire la grasse matinée|睡懶覺|faire 片語
+faire la sieste|睡午覺|faire 片語
+faire une pause|休息一下|faire 片語
+faire un tour|逛一圈|faire 片語
+faire une promenade|散步|faire 片語
+faire une balade|閒逛；散步|faire 片語
+faire une randonnée|健行|faire 片語
+faire un voyage|旅行|faire 片語
+faire du sport|做運動|faire 片語
+faire du vélo|騎腳踏車|faire 片語
+faire du jogging|慢跑|faire 片語
+faire du camping|露營|faire 片語
+faire du stop|搭便車|faire 片語
+faire du taekwondo|練跆拳道|faire 片語
+faire de la natation|游泳|faire 片語
+faire de la musique|玩音樂|faire 片語
+faire du théâtre|演戲|faire 片語
+faire de la photo|攝影|faire 片語
+faire du bruit|製造噪音|faire 片語
+faire du bien|有益；讓人舒服|faire 片語
+faire du mal à|傷害|faire 片語
+faire mal|弄痛|faire 片語
+faire peur à|嚇|faire 片語
+faire plaisir à|使……開心|faire 片語
+faire confiance à|信任|faire 片語
+faire la connaissance de|認識|faire 片語
+faire connaissance|互相認識|faire 片語
+faire ses devoirs|寫作業|faire 片語
+faire ses études|求學|faire 片語
+faire des études de droit|唸法律|faire 片語
+faire des progrès|進步|faire 片語
+faire des économies|省錢；存錢|faire 片語
+faire des efforts|努力|faire 片語
+faire des bêtises|做蠢事；調皮搗蛋|faire 片語
+faire des projets|計畫|faire 片語
+faire des heures supplémentaires|加班|faire 片語
+faire des histoires|無理取鬧；惹麻煩|faire 片語
+faire de son mieux|盡力|faire 片語
+faire son possible|盡己所能|faire 片語
+faire sa valise|收拾行李|faire 片語
+faire ses valises|打包行李|faire 片語
+faire ses adieux|告別|faire 片語
+faire sa toilette|梳洗|faire 片語
+faire semblant|假裝|faire 片語
+faire semblant de dormir|假裝睡覺|faire 片語
+faire exprès|故意|faire 片語
+faire partie de|屬於……的一部分|faire 片語
+faire face à|面對|faire 片語
+faire preuve de|展現出|faire 片語
+faire appel à|求助於|faire 片語
+faire allusion à|暗指|faire 片語
+faire référence à|參照；提及|faire 片語
+faire part de|告知|faire 片語
+faire le point|檢視現況；總結|faire 片語
+faire le nécessaire|做該做的事|faire 片語
+faire le plein|加滿油|faire 片語
+faire le tour du monde|環遊世界|faire 片語
+faire le premier pas|踏出第一步|faire 片語
+faire le clown|耍寶|faire 片語
+faire la tête|賭氣、擺臉色|faire 片語
+faire la gueule|擺臭臉（粗俗口語）|faire 片語
+faire la paix|和好|faire 片語
+faire la guerre|打仗|faire 片語
+faire la différence|分辨；造成差別|faire 片語
+faire la moue|噘嘴|faire 片語
+faire la bise|貼臉頰打招呼|faire 片語
+faire la cour à|追求|faire 片語
+faire la manche|乞討|faire 片語
+faire la sourde oreille|充耳不聞|faire 片語
+faire l'affaire|合用；可以應付|faire 片語
+faire l'impossible|竭盡全力|faire 片語
+faire l'idiot|裝傻；胡鬧|faire 片語
+faire un effort|努力一下|faire 片語
+faire un choix|做選擇|faire 片語
+faire un cadeau|送禮物|faire 片語
+faire un rêve|做夢|faire 片語
+faire un cauchemar|做惡夢|faire 片語
+faire un stage|實習|faire 片語
+faire un exposé|做口頭報告|faire 片語
+faire un discours|演講|faire 片語
+faire un détour|繞路|faire 片語
+faire un vœu|許願|faire 片語
+faire un régime|節食|faire 片語
+faire un don|捐贈|faire 片語
+faire un signe|打手勢|faire 片語
+faire un nœud|打結|faire 片語
+faire un malaise|身體突然不適、昏倒|faire 片語
+faire une faute|犯錯（拼寫、文法）|faire 片語
+faire une demande|提出申請|faire 片語
+faire une réservation|訂位；預約|faire 片語
+faire une proposition|提議|faire 片語
+faire une surprise|給驚喜|faire 片語
+faire une photo|拍照|faire 片語
+faire une blague|開玩笑|faire 片語
+faire une crise de nerfs|情緒崩潰|faire 片語
+faire une gaffe|說錯話、出糗|faire 片語
+faire une scène|大吵大鬧|faire 片語
+faire une nuit blanche|熬夜沒睡|faire 片語
+faire une liste|列清單|faire 片語
+faire tomber|弄倒|faire 片語
+faire bouillir de l'eau|燒開水|faire 片語
+faire cuire|煮熟|faire 片語
+faire entrer quelqu'un|讓某人進來|faire 片語
+faire savoir|讓人知道|faire 片語
+faire venir un médecin|請醫生來|faire 片語
+faire réparer sa voiture|把車送修|faire 片語
+faire bonne impression|給人好印象|faire 片語
+faire mauvaise impression|給人壞印象|faire 片語
+faire d'une pierre deux coups|一石二鳥|faire 片語
+faire gaffe|小心（口語）|faire 片語
+faire chou blanc|一無所獲|faire 片語
+faire long feu|失敗；沒成功|faire 片語
+faire fortune|發財|faire 片語
+faire faillite|破產|faire 片語
+faire carrière|發展事業|faire 片語
+faire demi-tour|掉頭|faire 片語
+faire marche arrière|倒車；反悔|faire 片語
+faire signe à|向……示意|faire 片語
+faire jeune|看起來年輕|faire 片語
+faire son âge|看起來符合實際年齡|faire 片語
+faire la part des choses|權衡利弊、通情達理|faire 片語
+faire les quatre cents coups|放蕩不羈、胡作非為|faire 片語
+Il fait beau|天氣很好|faire 片語
+Il fait mauvais|天氣不好|faire 片語
+Il fait chaud|天氣熱|faire 片語
+Il fait froid|天氣冷|faire 片語
+Il fait frais|天氣涼爽|faire 片語
+Il fait doux|天氣溫和|faire 片語
+Il fait nuit|天黑了|faire 片語
+Il fait jour|天亮了|faire 片語
+Ça fait deux heures que j'attends|我已經等了兩個小時|faire 片語
+Ça ne fait rien|沒關係|faire 片語
+mettre la table|擺餐具|mettre 片語
+mettre au point|調整；研發完成|mettre 片語
+mettre au courant|告知|mettre 片語
+mettre au monde|生下|mettre 片語
+mettre à jour|更新|mettre 片語
+mettre à la poubelle|丟進垃圾桶|mettre 片語
+mettre à la porte|趕出門；解僱|mettre 片語
+mettre à l'abri|安置到安全處|mettre 片語
+mettre à profit|善用|mettre 片語
+mettre en place|設置；建立|mettre 片語
+mettre en œuvre|實施|mettre 片語
+mettre en marche|啟動|mettre 片語
+mettre en ordre|整理|mettre 片語
+mettre en valeur|凸顯|mettre 片語
+mettre en garde|警告|mettre 片語
+mettre en danger|使陷入危險|mettre 片語
+mettre en question|質疑|mettre 片語
+mettre en scène|執導；搬上舞台|mettre 片語
+mettre en colère|激怒|mettre 片語
+mettre en ligne|上傳到網路|mettre 片語
+mettre de côté|放到一邊；存下來|mettre 片語
+mettre de l'ordre|整頓|mettre 片語
+mettre de l'argent de côté|存錢|mettre 片語
+mettre fin à|終結|mettre 片語
+mettre le feu à|放火；點燃氣氛|mettre 片語
+mettre le réveil|設鬧鐘|mettre 片語
+mettre le paquet|全力以赴（口語）|mettre 片語
+mettre la main sur|找到；抓住|mettre 片語
+mettre la main à la pâte|親自動手|mettre 片語
+mettre la charrue avant les bœufs|本末倒置|mettre 片語
+mettre les pieds dans le plat|說話不得體|mettre 片語
+mettre les points sur les i|把話說清楚|mettre 片語
+mettre l'accent sur|強調|mettre 片語
+mettre l'eau à la bouche|令人垂涎|mettre 片語
+mettre son grain de sel|插嘴、多管閒事|mettre 片語
+mettre du temps à|花時間做|mettre 片語
+mettre tous ses œufs dans le même panier|孤注一擲|mettre 片語
+mettre quelqu'un à l'aise|讓某人自在|mettre 片語
+se mettre à|開始做|mettre 片語
+se mettre à pleurer|哭了起來|mettre 片語
+se mettre à table|入座吃飯|mettre 片語
+se mettre au travail|開始工作|mettre 片語
+se mettre d'accord|達成協議|mettre 片語
+se mettre en route|出發上路|mettre 片語
+se mettre à la place de|設身處地|mettre 片語
+se mettre sur son trente-et-un|盛裝打扮起來|mettre 片語
+se mettre en quatre|竭盡全力幫忙|mettre 片語
+prendre le petit déjeuner|吃早餐|prendre 片語
+prendre un café|喝杯咖啡|prendre 片語
+prendre un verre|喝一杯|prendre 片語
+prendre un repas|用餐|prendre 片語
+prendre l'apéritif|喝開胃酒|prendre 片語
+prendre une douche|淋浴|prendre 片語
+prendre un bain|泡澡|prendre 片語
+prendre le train|搭火車|prendre 片語
+prendre le métro|搭地鐵|prendre 片語
+prendre l'avion|搭飛機|prendre 片語
+prendre le bus|搭公車|prendre 片語
+prendre un taxi|搭計程車|prendre 片語
+prendre la route|上路|prendre 片語
+prendre la fuite|逃跑|prendre 片語
+prendre la parole|發言|prendre 片語
+prendre la porte|離開、走人|prendre 片語
+prendre la place de|取代……的位置|prendre 片語
+prendre le temps de|花時間好好做|prendre 片語
+prendre le relais|接手|prendre 片語
+prendre le pouvoir|掌權|prendre 片語
+prendre le large|遠走；離開|prendre 片語
+prendre l'air|呼吸新鮮空氣|prendre 片語
+prendre l'habitude de|養成習慣|prendre 片語
+prendre l'initiative|主動|prendre 片語
+prendre du poids|體重增加|prendre 片語
+prendre du recul|退一步思考|prendre 片語
+prendre du temps|花時間|prendre 片語
+prendre du retard|延誤；進度落後|prendre 片語
+prendre du plaisir à|享受做某事|prendre 片語
+prendre de l'âge|上年紀|prendre 片語
+prendre des notes|做筆記|prendre 片語
+prendre des photos|拍照|prendre 片語
+prendre des nouvelles de|打聽……的近況|prendre 片語
+prendre des vacances|度假|prendre 片語
+prendre des risques|冒險|prendre 片語
+prendre des cours|上課|prendre 片語
+prendre des médicaments|吃藥|prendre 片語
+prendre des mesures|採取措施|prendre 片語
+prendre des gants|小心婉轉處理|prendre 片語
+prendre rendez-vous|預約|prendre 片語
+prendre contact avec|與……聯絡|prendre 片語
+prendre soin de|照顧|prendre 片語
+prendre part à|參加|prendre 片語
+prendre conscience de|意識到|prendre 片語
+prendre connaissance de|得知、閱悉|prendre 片語
+prendre froid|著涼|prendre 片語
+prendre feu|著火|prendre 片語
+prendre fin|結束|prendre 片語
+prendre forme|成形|prendre 片語
+prendre place|就座|prendre 片語
+prendre congé|告辭|prendre 片語
+prendre peur|害怕起來|prendre 片語
+prendre parti|表明立場|prendre 片語
+prendre racine|生根；等很久|prendre 片語
+prendre en charge|負責；承擔|prendre 片語
+prendre en compte|考慮到|prendre 片語
+prendre en considération|納入考量|prendre 片語
+prendre en photo|拍下|prendre 片語
+prendre au sérieux|認真看待|prendre 片語
+prendre au pied de la lettre|按字面理解|prendre 片語
+prendre à gauche|向左轉|prendre 片語
+prendre à cœur|放在心上|prendre 片語
+prendre à la légère|輕忽|prendre 片語
+prendre par surprise|出其不意|prendre 片語
+prendre pour|誤認為|prendre 片語
+prendre quelqu'un sous son aile|把某人納入羽翼下照顧|prendre 片語
+prendre quelqu'un la main dans le sac|當場逮到|prendre 片語
+prendre ses jambes à son cou|拔腿就跑|prendre 片語
+prendre son temps|慢慢來|prendre 片語
+prendre son courage à deux mains|鼓起勇氣|prendre 片語
+prendre une décision|做決定|prendre 片語
+prendre une assurance|投保|prendre 片語
+prendre un coup de soleil|曬傷|prendre 片語
+prendre un mauvais départ|開始得不順利|prendre 片語
+prendre un raccourci|抄近路|prendre 片語
+prendre le taureau par les cornes|勇敢面對困難|prendre 片語
+prendre la mouche|動輒發怒|prendre 片語
+s'y prendre bien|做法得當|prendre 片語
+s'y prendre mal|做法不對|prendre 片語
+s'en prendre à|責怪；攻擊|prendre 片語
+se prendre la tête|傷腦筋（口語）|prendre 片語
+se prendre pour|自以為是……|prendre 片語
+aller bien|身體好；順利|其他常用動詞片語
+aller mal|情況不好|其他常用動詞片語
+aller à pied|走路去|其他常用動詞片語
+aller à l'école|上學|其他常用動詞片語
+aller au travail|上班去|其他常用動詞片語
+aller au lit|上床睡覺|其他常用動詞片語
+aller aux toilettes|上廁所|其他常用動詞片語
+aller en cours|去上課|其他常用動詞片語
+aller en boîte|去夜店|其他常用動詞片語
+aller chez le médecin|去看醫生|其他常用動詞片語
+aller chez le coiffeur|去理髮|其他常用動詞片語
+aller chercher|去拿；去接|其他常用動詞片語
+aller voir un ami|去看朋友|其他常用動詞片語
+aller droit au but|直截了當|其他常用動詞片語
+aller de soi|不言而喻|其他常用動詞片語
+aller comme un gant|非常合身|其他常用動詞片語
+aller et venir|來來去去|其他常用動詞片語
+s'en aller|離開|其他常用動詞片語
+venir de|剛剛做完；來自|其他常用動詞片語
+venir à bout de|完成；克服|其他常用動詞片語
+venir en aide à|幫助|其他常用動詞片語
+venir au monde|出生|其他常用動詞片語
+revenir sur ses pas|折返|其他常用動詞片語
+revenir à soi|恢復意識|其他常用動詞片語
+donner rendez-vous à|約某人見面|其他常用動詞片語
+donner un coup de main|幫忙|其他常用動詞片語
+donner un coup de fil|打電話（口語）|其他常用動詞片語
+donner un coup de pied|踢一腳|其他常用動詞片語
+donner un conseil|給建議|其他常用動詞片語
+donner un cours|授課|其他常用動詞片語
+donner envie de|讓人想要|其他常用動詞片語
+donner l'exemple|以身作則|其他常用動詞片語
+donner l'impression de|給人……的感覺|其他常用動詞片語
+donner la parole à|讓……發言|其他常用動詞片語
+donner lieu à|引起|其他常用動詞片語
+donner naissance à|生下；產生|其他常用動詞片語
+donner raison à|認為……有理|其他常用動詞片語
+donner sa langue au chat|放棄猜謎|其他常用動詞片語
+donner sa parole|承諾|其他常用動詞片語
+donner sur la mer|面向大海|其他常用動詞片語
+donner à manger à|餵食|其他常用動詞片語
+donner du fil à retordre|製造麻煩|其他常用動詞片語
+donner le feu vert|放行、批准|其他常用動詞片語
+donner un pourboire|給小費|其他常用動詞片語
+se donner la main|手牽手|其他常用動詞片語
+se donner du mal|費盡心力|其他常用動詞片語
+se donner la peine de|費心做|其他常用動詞片語
+tenir bon|堅持住|其他常用動詞片語
+tenir compte de|考慮到|其他常用動詞片語
+tenir parole|守信用|其他常用動詞片語
+tenir sa promesse|信守諾言|其他常用動詞片語
+tenir debout|站得住腳|其他常用動詞片語
+tenir tête à|反抗|其他常用動詞片語
+tenir à|在乎；堅持|其他常用動詞片語
+tenir au courant|隨時告知|其他常用動詞片語
+tenir la main de|牽著……的手|其他常用動詞片語
+tenir le coup|撐下去|其他常用動詞片語
+se tenir droit|站直；坐直|其他常用動詞片語
+se tenir tranquille|安分待著|其他常用動詞片語
+passer un examen|參加考試|其他常用動詞片語
+passer du temps avec|和……共度時光|其他常用動詞片語
+passer de bons moments|度過愉快的時光|其他常用動詞片語
+passer une bonne soirée|度過愉快的夜晚|其他常用動詞片語
+passer la nuit|過夜|其他常用動詞片語
+passer l'aspirateur|吸地|其他常用動詞片語
+passer le temps|打發時間|其他常用動詞片語
+passer le permis de conduire|考駕照|其他常用動詞片語
+passer un coup de fil|打通電話|其他常用動詞片語
+passer une commande|下訂單|其他常用動詞片語
+passer par|經過|其他常用動詞片語
+passer à table|入席吃飯|其他常用動詞片語
+passer à l'action|採取行動|其他常用動詞片語
+passer à côté de|錯過|其他常用動詞片語
+passer à autre chose|放下，往前看|其他常用動詞片語
+passer à la télé|上電視|其他常用動詞片語
+passer inaperçu|不引人注意|其他常用動詞片語
+passer pour|被當作|其他常用動詞片語
+passer chez quelqu'un|順道拜訪某人|其他常用動詞片語
+passer sous silence|略過不提|其他常用動詞片語
+passer un mauvais quart d'heure|吃苦頭|其他常用動詞片語
+passer l'éponge|既往不咎|其他常用動詞片語
+passer du coq à l'âne|話題跳來跳去|其他常用動詞片語
+se passer de|不靠……也行|其他常用動詞片語
+perdre son temps|浪費時間|其他常用動詞片語
+perdre patience|失去耐心|其他常用動詞片語
+perdre espoir|失去希望|其他常用動詞片語
+perdre connaissance|昏倒|其他常用動詞片語
+perdre la tête|失去理智|其他常用動詞片語
+perdre la face|丟臉|其他常用動詞片語
+perdre la vie|喪生|其他常用動詞片語
+perdre le contrôle|失控|其他常用動詞片語
+perdre le fil|思緒中斷|其他常用動詞片語
+perdre le nord|暈頭轉向|其他常用動詞片語
+perdre les pédales|慌亂失措|其他常用動詞片語
+perdre l'équilibre|失去平衡|其他常用動詞片語
+perdre de vue|失去聯絡；看不見|其他常用動詞片語
+perdre son emploi|失業|其他常用動詞片語
+perdre son sang-froid|失去冷靜|其他常用動詞片語
+gagner sa vie|謀生|其他常用動詞片語
+gagner du temps|爭取時間；省時|其他常用動詞片語
+gagner de l'argent|賺錢|其他常用動詞片語
+gagner au loto|中樂透|其他常用動詞片語
+gagner à être connu|越認識越覺得好|其他常用動詞片語
+tomber malade|生病|其他常用動詞片語
+tomber amoureux de|愛上|其他常用動詞片語
+tomber enceinte|懷孕|其他常用動詞片語
+tomber en panne|拋錨；故障|其他常用動詞片語
+tomber dans les pommes|昏倒（口語）|其他常用動詞片語
+tomber par terre|跌倒在地|其他常用動詞片語
+tomber de sommeil|睏得要命|其他常用動詞片語
+tomber de haut|大失所望|其他常用動詞片語
+tomber d'accord|達成共識|其他常用動詞片語
+tomber sur|偶然遇見|其他常用動詞片語
+tomber bien|來得正好|其他常用動詞片語
+tomber mal|來得不巧|其他常用動詞片語
+tomber à l'eau|告吹、落空|其他常用動詞片語
+tomber à pic|來得正是時候|其他常用動詞片語
+tomber des nues|大吃一驚|其他常用動詞片語
+tomber en ruine|倒塌、荒廢|其他常用動詞片語
+laisser tomber|放棄；算了|其他常用動詞片語
+laisser tranquille|不打擾|其他常用動詞片語
+laisser un message|留言|其他常用動詞片語
+laisser faire|放任|其他常用動詞片語
+laisser entendre|暗示|其他常用動詞片語
+laisser à désirer|有待改進|其他常用動詞片語
+laisser le choix|給予選擇|其他常用動詞片語
+laisser passer|讓路；放過|其他常用動詞片語
+laisser un pourboire|留小費|其他常用動詞片語
+se laisser aller|放縱自己|其他常用動詞片語
+se laisser faire|任人擺布|其他常用動詞片語
+poser une question|問問題|其他常用動詞片語
+poser un problème|造成問題|其他常用動詞片語
+poser sa candidature|應徵|其他常用動詞片語
+poser un lapin à|放……鴿子|其他常用動詞片語
+rendre visite à|拜訪（人）|其他常用動詞片語
+rendre service à|幫……的忙|其他常用動詞片語
+rendre la monnaie|找零|其他常用動詞片語
+rendre heureux|使幸福|其他常用動詞片語
+rendre fou|使發瘋|其他常用動詞片語
+rendre un livre|還書|其他常用動詞片語
+rendre hommage à|向……致敬|其他常用動詞片語
+rendre compte de|報告|其他常用動詞片語
+se rendre compte de|意識到|其他常用動詞片語
+se rendre à|前往|其他常用動詞片語
+jouer au football|踢足球|其他常用動詞片語
+jouer aux échecs|下西洋棋|其他常用動詞片語
+jouer aux cartes|玩撲克牌|其他常用動詞片語
+jouer aux jeux vidéo|打電動|其他常用動詞片語
+jouer du piano|彈鋼琴（樂器用 du）|其他常用動詞片語
+jouer de la guitare|彈吉他|其他常用動詞片語
+jouer un rôle|扮演角色|其他常用動詞片語
+jouer un tour à|捉弄|其他常用動詞片語
+jouer avec le feu|玩火|其他常用動詞片語
+jouer à cache-cache|玩捉迷藏|其他常用動詞片語
+casser les pieds à|煩擾某人（口語）|其他常用動詞片語
+casser la croûte|吃點東西（口語）|其他常用動詞片語
+casser la baraque|大獲成功（口語）|其他常用動詞片語
+se casser la tête|傷透腦筋|其他常用動詞片語
+se casser la jambe|摔斷腿|其他常用動詞片語
+couper la parole à|打斷……說話|其他常用動詞片語
+couper les cheveux en quatre|吹毛求疵|其他常用動詞片語
+couper la poire en deux|各退一步|其他常用動詞片語
+couper le souffle|令人屏息|其他常用動詞片語
+se couper les cheveux|剪頭髮|其他常用動詞片語
+tourner en rond|原地打轉|其他常用動詞片語
+tourner à droite|右轉|其他常用動詞片語
+tourner la page|翻頁；放下過去|其他常用動詞片語
+tourner autour du pot|拐彎抹角|其他常用動詞片語
+tourner un film|拍電影|其他常用動詞片語
+tourner le dos à|背對；拋棄|其他常用動詞片語
+mener une vie tranquille|過平靜的生活|其他常用動詞片語
+mener à bien|順利完成|其他常用動詞片語
+mener en bateau|哄騙|其他常用動詞片語
+porter plainte|提告；報案|其他常用動詞片語
+porter bonheur|帶來好運|其他常用動詞片語
+porter malheur|帶來厄運|其他常用動詞片語
+porter secours à|救助|其他常用動詞片語
+porter des lunettes|戴眼鏡|其他常用動詞片語
+porter ses fruits|開花結果；見效|其他常用動詞片語
+porter atteinte à|損害|其他常用動詞片語
+porter sur|關於|其他常用動詞片語
+porter le chapeau|背黑鍋|其他常用動詞片語
+courir un risque|冒風險|其他常用動詞片語
+courir après|追逐|其他常用動詞片語
+courir sur le haricot|惹人煩（口語）|其他常用動詞片語
+ouvrir l'œil|提高警覺|其他常用動詞片語
+ouvrir un compte|開戶|其他常用動詞片語
+fermer la porte à clé|鎖門|其他常用動詞片語
+fermer les yeux sur|對……睜一隻眼閉一隻眼|其他常用動詞片語
+dire la vérité|說實話|其他常用動詞片語
+dire un mensonge|說謊|其他常用動詞片語
+dire au revoir|說再見|其他常用動詞片語
+dire du mal de|說……壞話|其他常用動詞片語
+dire du bien de|說……好話|其他常用動詞片語
+dire des bêtises|說傻話|其他常用動詞片語
+dire merci|道謝|其他常用動詞片語
+dire ses quatre vérités à|當面數落|其他常用動詞片語
+parler de tout et de rien|天南地北地聊|其他常用動詞片語
+parler dans le vide|白費唇舌|其他常用動詞片語
+parler à voix basse|小聲說話|其他常用動詞片語
+parler à voix haute|大聲說話|其他常用動詞片語
+parler affaires|談生意|其他常用動詞片語
+parler français couramment|法文說得流利|其他常用動詞片語
+parler sans réfléchir|說話不經大腦|其他常用動詞片語
+demander un service à|請……幫忙|其他常用動詞片語
+demander son chemin|問路|其他常用動詞片語
+demander pardon|請求原諒|其他常用動詞片語
+demander l'addition|要帳單|其他常用動詞片語
+demander conseil à|請教|其他常用動詞片語
+demander la lune|要求不可能的事|其他常用動詞片語
+poser ses conditions|提出條件|其他常用動詞片語
+raconter une histoire|講故事|其他常用動詞片語
+raconter sa vie|講述自己的人生|其他常用動詞片語
+raconter des salades|說謊、胡扯|其他常用動詞片語
+tenir une promesse|遵守承諾|其他常用動詞片語
+faire une promesse|許下承諾|其他常用動詞片語
+garder un secret|保密|其他常用動詞片語
+garder le silence|保持沉默|其他常用動詞片語
+garder son calme|保持冷靜|其他常用動詞片語
+garder espoir|懷抱希望|其他常用動詞片語
+garder la forme|保持體態|其他常用動詞片語
+garder contact|保持聯絡|其他常用動詞片語
+garder les enfants|照顧小孩|其他常用動詞片語
+garder à l'esprit|牢記|其他常用動詞片語
+sauver la vie à|救……的命|其他常用動詞片語
+sauver les apparences|顧全面子|其他常用動詞片語
+sauter aux yeux|顯而易見|其他常用動詞片語
+sauter une ligne|空一行|其他常用動詞片語
+sauter le pas|下定決心跨出一步|其他常用動詞片語
+trouver du travail|找到工作|其他常用動詞片語
+trouver une solution|找到解決辦法|其他常用動詞片語
+trouver la mort|喪命|其他常用動詞片語
+trouver le temps long|覺得時間過得很慢|其他常用動詞片語
+trouver chaussure à son pied|找到合適的對象|其他常用動詞片語
+chercher midi à quatorze heures|把事情想得太複雜|其他常用動詞片語
+chercher la petite bête|吹毛求疵|其他常用動詞片語
+chercher des ennuis|自找麻煩|其他常用動詞片語
+chercher un appartement|找公寓|其他常用動詞片語
+changer d'avis|改變主意|其他常用動詞片語
+changer de train|轉車|其他常用動詞片語
+changer les idées à|幫……轉換心情|其他常用動詞片語
+se changer les idées|轉換心情|其他常用動詞片語
+tirer la langue|吐舌頭|其他常用動詞片語
+tirer les vers du nez à|套某人的話|其他常用動詞片語
+tirer son épingle du jeu|全身而退|其他常用動詞片語
+tirer parti de|利用|其他常用動詞片語
+tirer une leçon de|從……學到教訓|其他常用動詞片語
+tirer le diable par la queue|生活拮据|其他常用動詞片語
+se tirer d'affaire|脫離困境|其他常用動詞片語
+attirer l'attention|吸引注意|其他常用動詞片語
+attirer des ennuis|招惹麻煩|其他常用動詞片語
+attraper un rhume|感冒|其他常用動詞片語
+attraper froid|著涼|其他常用動詞片語
+attendre un enfant|懷有身孕|其他常用動詞片語
+attendre avec impatience|殷切期待|其他常用動詞片語
+s'attendre à|預料到|其他常用動詞片語
+il faut s'attendre à tout|什麼情況都可能發生|其他常用動詞片語
+compter sur|依靠；指望|其他常用動詞片語
+compter faire|打算做|其他常用動詞片語
+se débrouiller tout seul|自己想辦法應付|其他常用動詞片語
+se débarrasser de|擺脫|其他常用動詞片語
+se moquer de|嘲笑；不在乎|其他常用動詞片語
+se méfier de|提防|其他常用動詞片語
+se souvenir de|記得|其他常用動詞片語
+se tromper de numéro|打錯電話|其他常用動詞片語
+se tromper de chemin|走錯路|其他常用動詞片語
+se rendre utile|幫上忙|其他常用動詞片語
+se servir de|使用|其他常用動詞片語
+se plaindre de|抱怨|其他常用動詞片語
+se battre contre|對抗|其他常用動詞片語
+se disputer avec|與……吵架|其他常用動詞片語
+se réconcilier avec|與……和好|其他常用動詞片語
+se marier avec|與……結婚|其他常用動詞片語
+se fiancer avec|與……訂婚|其他常用動詞片語
+se séparer de|與……分開|其他常用動詞片語
+se lever du bon pied|一早心情好|其他常用動詞片語
+se lever du pied gauche|一早起來心情差|其他常用動詞片語
+se coucher tard|晚睡|其他常用動詞片語
+se coucher tôt|早睡|其他常用動詞片語
+se lever tôt|早起|其他常用動詞片語
+se laver les mains|洗手|其他常用動詞片語
+se brosser les dents|刷牙|其他常用動詞片語
+se faire mal|弄傷自己|其他常用動詞片語
+se faire des amis|交朋友|其他常用動詞片語
+se faire couper les cheveux|去剪頭髮|其他常用動詞片語
+se faire avoir|被騙（口語）|其他常用動詞片語
+se faire remarquer|引人注目|其他常用動詞片語
+se faire voler son sac|包包被偷|其他常用動詞片語
+se faire à l'idée|慢慢接受這個想法|其他常用動詞片語
+se faire une raison|認了、看開|其他常用動詞片語
+s'en sortir|脫困；應付得來|其他常用動詞片語
+s'en moquer|不在乎|其他常用動詞片語
+s'en ficher|不在乎（口語）|其他常用動詞片語
+s'en vouloir|自責|其他常用動詞片語
+en vouloir à|怨恨|其他常用動詞片語
+Je m'en fiche|我才不在乎（口語）|其他常用動詞片語
+Je t'en veux|我在生你的氣|其他常用動詞片語
+Je ne t'en veux pas|我不怪你|其他常用動詞片語
+s'entendre bien avec|與……處得好|其他常用動詞片語
+s'occuper de|照顧；負責|其他常用動詞片語
+s'occuper de ses affaires|管好自己的事|其他常用動詞片語
+s'habituer à|適應|其他常用動詞片語
+s'inquiéter pour|為……擔心|其他常用動詞片語
+s'intéresser à|對……感興趣|其他常用動詞片語
+s'inscrire à|報名；註冊|其他常用動詞片語
+s'excuser de|為……道歉|其他常用動詞片語
+s'attaquer à|著手處理；攻擊|其他常用動詞片語
+s'endormir tard|很晚才睡著|其他常用動詞片語
+s'amuser à|以……為樂|其他常用動詞片語
+s'arrêter de fumer|戒菸|其他常用動詞片語
+s'approcher de|靠近|其他常用動詞片語
+s'éloigner de|遠離|其他常用動詞片語
+s'appuyer sur|依靠；依據|其他常用動詞片語
+s'apprêter à|準備要|其他常用動詞片語
+y arriver|做得到|其他常用動詞片語
+Je n'y arrive pas|我做不到|其他常用動詞片語
+y tenir|很在乎這件事|其他常用動詞片語
+s'y connaître en|精通……|其他常用動詞片語
+s'y habituer|習慣這件事|其他常用動詞片語
+Je n'y suis pour rien|這不關我的事|其他常用動詞片語
+Je n'y peux rien|我也無能為力|其他常用動詞片語
+Ça y est|好了；完成了|其他常用動詞片語
+On y va ?|我們走吧？|其他常用動詞片語
+Allons-y !|我們走吧！|其他常用動詞片語
+Vas-y !|去吧！加油！|其他常用動詞片語
+Allez-y !|您請；去吧！|其他常用動詞片語
+il y a trois jours|三天前|其他常用動詞片語
+il faut|必須|其他常用動詞片語
+il faut que tu partes|你必須離開|其他常用動詞片語
+il vaut mieux|最好|其他常用動詞片語
+il vaut mieux attendre|最好等一下|其他常用動詞片語
+il suffit de|只要……就夠了|其他常用動詞片語
+il reste du pain|還有麵包|其他常用動詞片語
+il me manque dix euros|我還差十歐元|其他常用動詞片語
+il s'agit de|關於；是……|其他常用動詞片語
+il se peut que|可能|其他常用動詞片語
+il paraît que|聽說|其他常用動詞片語
+il semble que|似乎|其他常用動詞片語
+il est possible que|有可能|其他常用動詞片語
+il est interdit de fumer|禁止吸菸|其他常用動詞片語
+il est temps de partir|該走了|其他常用動詞片語
+il est question de|談到；涉及|其他常用動詞片語
+il n'y a pas moyen de|沒辦法|其他常用動詞片語
+il n'y a qu'à|只要……就好|其他常用動詞片語
+valoir la peine|值得|其他常用動詞片語
+Ça vaut le coup|這很值得|其他常用動詞片語
+Ça ne vaut pas la peine|這不值得|其他常用動詞片語
+valoir mieux|較好|其他常用動詞片語
+vouloir dire|意思是|其他常用動詞片語
+vouloir bien|願意|其他常用動詞片語
+pouvoir compter sur|可以指望|其他常用動詞片語
+savoir par cœur|背得滾瓜爛熟|其他常用動詞片語
+apprendre par cœur|背誦|其他常用動詞片語
+connaître par cœur|熟記|其他常用動詞片語
+connaître quelqu'un de vue|見過某人但不熟|其他常用動詞片語
+croire en Dieu|信上帝|其他常用動詞片語
+croire au père Noël|太天真；痴心妄想|其他常用動詞片語
+croire sur parole|相信別人的話|其他常用動詞片語
+mourir de faim|餓死了|其他常用動詞片語
+mourir de soif|渴死了|其他常用動詞片語
+mourir de froid|凍死了|其他常用動詞片語
+mourir d'envie de|超想要|其他常用動詞片語
+vivre au jour le jour|過一天算一天|其他常用動詞片語
+vivre sa vie|過自己的生活|其他常用動詞片語
+vivre d'amour et d'eau fraîche|有情飲水飽|其他常用動詞片語
+vivre à l'étranger|旅居國外|其他常用動詞片語
+bien s'amuser|玩得很開心|其他常用動詞片語
+bien manger|吃得好|其他常用動詞片語
+en finir avec|了結|其他常用動詞片語
+en venir aux mains|動手打起來|其他常用動詞片語
+en rester là|到此為止|其他常用動詞片語
+en parler|談論這件事|其他常用動詞片語
+N'en parlons plus|別再說這件事了|其他常用動詞片語
+en dire long|說明很多事|其他常用動詞片語
+remettre à plus tard|延後|其他常用動詞片語
+remettre en question|重新檢討|其他常用動詞片語
+remettre les pendules à l'heure|把事情講清楚|其他常用動詞片語
+remettre à demain|拖到明天|其他常用動詞片語
+ranger sa chambre|整理房間|其他常用動詞片語
+plier les vêtements|摺衣服|其他常用動詞片語
+repasser une chemise|燙襯衫|其他常用動詞片語
+arroser les plantes|澆花|其他常用動詞片語
+sortir les poubelles|倒垃圾|其他常用動詞片語
+sortir le chien|遛狗|其他常用動詞片語
+sortir avec quelqu'un|和某人交往；和某人出去|其他常用動詞片語
+sortir de l'ordinaire|與眾不同|其他常用動詞片語
+partir en vacances|去度假|其他常用動詞片語
+partir en voyage|去旅行|其他常用動詞片語
+partir de zéro|從零開始|其他常用動詞片語
+repartir à zéro|重新開始|其他常用動詞片語
+rentrer à la maison|回家|其他常用動詞片語
+rentrer chez soi|回到自己家|其他常用動詞片語
+rentrer tard|晚歸|其他常用動詞片語
+rater le train|沒趕上火車|其他常用動詞片語
+rater un examen|考試不及格|其他常用動詞片語
+rater une occasion|錯過機會|其他常用動詞片語
+réussir un examen|考試及格|其他常用動詞片語
+réussir dans la vie|人生有成|其他常用動詞片語
+saisir l'occasion|把握機會|其他常用動詞片語
+profiter de|利用；享受|其他常用動詞片語
+profiter de la vie|享受人生|其他常用動詞片語
+profiter de l'occasion|趁機|其他常用動詞片語
+éviter de|避免|其他常用動詞片語
+finir par|最後終於|其他常用動詞片語
+réussir à|成功做到|其他常用動詞片語
+hésiter à|猶豫|其他常用動詞片語
+apprendre à|學習做|其他常用動詞片語
+empêcher de|阻止|其他常用動詞片語
+permettre de|允許；使能夠|其他常用動詞片語
+promettre de|承諾|其他常用動詞片語
+conseiller de|建議|其他常用動詞片語
+risquer de|可能會；有……的風險|其他常用動詞片語
+rêver de|夢想|其他常用動詞片語
+tenter de|試圖|其他常用動詞片語
+servir à|用來|其他常用動詞片語
+ressembler à|像|其他常用動詞片語
+appartenir à|屬於|其他常用動詞片語
+participer à|參加|其他常用動詞片語
+assister à|出席；目睹|其他常用動詞片語
+réfléchir à|思考|其他常用動詞片語
+penser à|想到；想念|其他常用動詞片語
+penser de|對……的看法|其他常用動詞片語
+répondre à|回答|其他常用動詞片語
+obéir à|服從|其他常用動詞片語
+renoncer à|放棄|其他常用動詞片語
+résister à|抵抗|其他常用動詞片語
+plaire à|討……喜歡|其他常用動詞片語
+manquer de|缺乏|其他常用動詞片語
+manquer de temps|時間不夠|其他常用動詞片語
+manquer à|使……想念|其他常用動詞片語
+dépendre de|取決於|其他常用動詞片語
+douter de|懷疑|其他常用動詞片語
+remercier de|感謝|其他常用動詞片語
+accuser de|指控|其他常用動詞片語
+remplir un formulaire|填表格|其他常用動詞片語
+consister à|在於|其他常用動詞片語
+tarder à|遲遲不做|其他常用動詞片語
+Quelle heure est-il ?|現在幾點？|時間與頻率
+Vous avez l'heure ?|您知道現在幾點嗎？|時間與頻率
+Il est trois heures|現在三點|時間與頻率
+Il est trois heures et demie|現在三點半|時間與頻率
+Il est trois heures et quart|現在三點十五分|時間與頻率
+Il est trois heures moins le quart|現在兩點四十五分|時間與頻率
+à quelle heure ?|幾點？|時間與頻率
+à huit heures pile|八點整|時間與頻率
+vers huit heures|大約八點|時間與頻率
+aujourd'hui même|就在今天|時間與頻率
+de nos jours|如今|時間與頻率
+ce soir|今晚|時間與頻率
+hier soir|昨晚|時間與頻率
+la veille|前一天|時間與頻率
+le lendemain|隔天|時間與頻率
+le surlendemain|兩天後的那一天|時間與頻率
+tous les deux jours|每兩天|時間與頻率
+chaque jour|每天|時間與頻率
+chaque fois|每次|時間與頻率
+une fois par jour|一天一次|時間與頻率
+deux fois par semaine|一週兩次|時間與頻率
+toute la journée|整天|時間與頻率
+toute la nuit|整夜|時間與頻率
+tout le temps|一直；總是|時間與頻率
+tout d'un coup|突然間|時間與頻率
+tout d'abord|首先|時間與頻率
+de temps en temps|偶爾|時間與頻率
+de temps à autre|不時|時間與頻率
+la plupart du temps|大部分時間|時間與頻率
+en même temps|同時|時間與頻率
+à la fois|同時；既……又|時間與頻率
+à l'époque|在當時|時間與頻率
+à ce moment-là|在那時|時間與頻率
+en ce moment|此刻；最近|時間與頻率
+pour le moment|目前|時間與頻率
+pour l'instant|目前|時間與頻率
+au bon moment|在對的時刻|時間與頻率
+au mauvais moment|在不對的時刻|時間與頻率
+au dernier moment|在最後一刻|時間與頻率
+au début|一開始|時間與頻率
+au début de|在……初|時間與頻率
+à la fin|最後|時間與頻率
+à la fin de|在……末|時間與頻率
+au milieu de|在……中間|時間與頻率
+au bout de|在……之後；在……盡頭|時間與頻率
+au cours de|在……過程中|時間與頻率
+au fur et à mesure|逐漸；隨著|時間與頻率
+au plus tard|最晚|時間與頻率
+au plus tôt|最早|時間與頻率
+au plus vite|儘快|時間與頻率
+dès que possible|儘快|時間與頻率
+le plus tôt possible|越早越好|時間與頻率
+dès maintenant|從現在起|時間與頻率
+dès le début|從一開始|時間與頻率
+à partir de maintenant|從現在開始|時間與頻率
+à l'avenir|今後|時間與頻率
+à l'avance|事先|時間與頻率
+à temps|及時|時間與頻率
+depuis longtemps|很久以來|時間與頻率
+depuis toujours|一直以來|時間與頻率
+depuis peu|不久前開始|時間與頻率
+pendant longtemps|長時間|時間與頻率
+pendant ce temps|與此同時|時間與頻率
+en une heure|在一小時內（完成）|時間與頻率
+dans une heure|一小時後|時間與頻率
+d'ici demain|到明天為止|時間與頻率
+d'ici là|在那之前|時間與頻率
+d'ici peu|不久之內|時間與頻率
+jusqu'à présent|到目前為止|時間與頻率
+jusqu'ici|到現在；到這裡|時間與頻率
+jusqu'au bout|到底|時間與頻率
+il y a longtemps|很久以前|時間與頻率
+il y a un an|一年前|時間與頻率
+Il était une fois|從前從前|時間與頻率
+un de ces jours|改天|時間與頻率
+un jour ou l'autre|遲早有一天|時間與頻率
+un jour sur deux|每隔一天|時間與頻率
+tôt ou tard|遲早|時間與頻率
+de plus en plus tard|越來越晚|時間與頻率
+du matin au soir|從早到晚|時間與頻率
+jour et nuit|日日夜夜|時間與頻率
+du jour au lendemain|一夕之間|時間與頻率
+au jour le jour|一天一天地|時間與頻率
+de bonne heure|很早|時間與頻率
+à l'aube|破曉時分|時間與頻率
+au lever du soleil|日出時|時間與頻率
+au coucher du soleil|日落時|時間與頻率
+en plein jour|大白天|時間與頻率
+en pleine nuit|深夜|時間與頻率
+en fin de journée|傍晚時分|時間與頻率
+en fin de semaine|週末前後|時間與頻率
+en début d'après-midi|下午稍早|時間與頻率
+en semaine|平日|時間與頻率
+en été|在夏天|時間與頻率
+au printemps|在春天|時間與頻率
+au mois de mai|在五月|時間與頻率
+au vingtième siècle|在二十世紀|時間與頻率
+dans les années 90|在九〇年代|時間與頻率
+Quel jour sommes-nous ?|今天星期幾？|時間與頻率
+On est quel jour ?|今天星期幾？（口語）|時間與頻率
+Nous sommes lundi|今天星期一|時間與頻率
+Quelle est la date d'aujourd'hui ?|今天幾月幾日？|時間與頻率
+On est le combien ?|今天幾號？（口語）|時間與頻率
+C'est le 20 décembre|今天是12月20日|時間與頻率
+Le temps passe vite|時間過得真快|時間與頻率
+Le temps, c'est de l'argent|時間就是金錢|時間與頻率
+J'ai tout mon temps|我有的是時間|時間與頻率
+Je n'ai pas le temps|我沒有時間|時間與頻率
+Je suis pressé|我趕時間（男性）|時間與頻率
+Dépêche-toi !|快一點！|時間與頻率
+Dépêchez-vous !|請快一點！|時間與頻率
+Prenez votre temps|您慢慢來|時間與頻率
+Rien ne presse|不急|時間與頻率
+Il est tôt|時間還早|時間與頻率
+Il est tard|很晚了|時間與頻率
+Il se fait tard|時候不早了|時間與頻率
+Il est trop tard|太遲了|時間與頻率
+Mieux vaut tard que jamais|遲做總比不做好|時間與頻率
+une bonne fois pour toutes|一勞永逸|時間與頻率
+pour la première fois|第一次|時間與頻率
+pour la dernière fois|最後一次|時間與頻率
+encore une fois|再一次|時間與頻率
+une autre fois|下次；另一次|時間與頻率
+une fois de plus|又一次|時間與頻率
+deux fois plus|兩倍之多|時間與頻率
+plusieurs fois|好幾次|時間與頻率
+à plusieurs reprises|多次|時間與頻率
+à chaque instant|時時刻刻|時間與頻率
+à tout moment|隨時|時間與頻率
+à n'importe quelle heure|任何時間|時間與頻率
+en un clin d'œil|一眨眼|時間與頻率
+en un rien de temps|轉眼間|時間與頻率
+sur le coup|當下|時間與頻率
+sans cesse|不停地|時間與頻率
+sans arrêt|不停地|時間與頻率
+pour toujours|永遠|時間與頻率
+à jamais|永遠|時間與頻率
+plus jamais|再也不|時間與頻率
+presque jamais|幾乎從不|時間與頻率
+comme d'habitude|一如往常|時間與頻率
+d'habitude|平常|時間與頻率
+en temps normal|平時|時間與頻率
+avant tout|首先；最重要的是|時間與頻率
+avant de partir|離開前|時間與頻率
+après avoir mangé|吃完飯後|時間與頻率
+juste avant|就在……之前|時間與頻率
+juste après|緊接著|時間與頻率
+peu de temps après|不久之後|時間與頻率
+par la suite|隨後|時間與頻率
+aussitôt dit, aussitôt fait|說做就做|時間與頻率
+l'heure de pointe|尖峰時間|時間與頻率
+le décalage horaire|時差|時間與頻率
+à gauche|在左邊|地點與方位
+à droite|在右邊|地點與方位
+à gauche de|在……左邊|地點與方位
+à droite de|在……右邊|地點與方位
+à côté|旁邊；隔壁|地點與方位
+en face|對面|地點與方位
+entre les deux|在兩者之間|地點與方位
+près d'ici|離這裡不遠|地點與方位
+loin d'ici|離這裡很遠|地點與方位
+au-dessous de|在……下方|地點與方位
+en haut de|在……頂端|地點與方位
+en bas de|在……底部|地點與方位
+à l'intérieur|在裡面|地點與方位
+à l'extérieur|在外面|地點與方位
+à l'intérieur de|在……內部|地點與方位
+à l'extérieur de|在……外部|地點與方位
+en dehors de|在……之外；除了|地點與方位
+au centre de|在……中央|地點與方位
+au coin de la rue|在街角|地點與方位
+au bout de la rue|在街尾|地點與方位
+au fond de|在……深處|地點與方位
+au fond du couloir|在走廊盡頭|地點與方位
+au bord de|在……邊緣|地點與方位
+au bord de la route|在路邊|地點與方位
+le long de|沿著|地點與方位
+au nord de|在……北邊|地點與方位
+au sud de|在……南邊|地點與方位
+à l'est de|在……東邊|地點與方位
+à l'ouest de|在……西邊|地點與方位
+au premier étage|在二樓（法國的一樓之上）|地點與方位
+au rez-de-chaussée|在一樓|地點與方位
+au sous-sol|在地下室|地點與方位
+à la campagne|在鄉下|地點與方位
+à la montagne|在山上|地點與方位
+à la plage|在沙灘|地點與方位
+au centre-ville|在市中心|地點與方位
+en ville|在城裡|地點與方位
+en banlieue|在郊區|地點與方位
+en province|在外省（巴黎以外）|地點與方位
+en plein air|在戶外|地點與方位
+en pleine nature|在大自然中|地點與方位
+dans la rue|在街上|地點與方位
+chez moi|在我家|地點與方位
+chez le dentiste|在牙醫診所|地點與方位
+quelque part|某處|地點與方位
+nulle part|哪裡都沒有|地點與方位
+partout dans le monde|全世界各地|地點與方位
+n'importe où|任何地方|地點與方位
+par ici|往這邊|地點與方位
+par là|往那邊|地點與方位
+d'un bout à l'autre|從頭到尾|地點與方位
+de l'autre côté|在另一邊|地點與方位
+des deux côtés|在兩邊|地點與方位
+de tous les côtés|從四面八方|地點與方位
+de loin|從遠處；遠遠地|地點與方位
+de près|近看；仔細地|地點與方位
+côte à côte|肩並肩|地點與方位
+face à face|面對面|地點與方位
+dos à dos|背對背|地點與方位
+d'une ville à l'autre|從一個城市到另一個城市|地點與方位
+en direction de|往……方向|地點與方位
+à deux pas d'ici|離這裡幾步路|地點與方位
+à cinq minutes à pied|走路五分鐘|地點與方位
+à mi-chemin|在半路|地點與方位
+sur place|在現場|地點與方位
+sur le chemin|在路上|地點與方位
+en route|在途中|地點與方位
+Je suis perdu|我迷路了（男性）|問路與交通
+Je suis perdue|我迷路了（女性）|問路與交通
+Pour aller à la gare, s'il vous plaît ?|請問火車站怎麼走？|問路與交通
+Où se trouve la station de métro ?|地鐵站在哪裡？|問路與交通
+C'est loin ?|很遠嗎？|問路與交通
+C'est à côté|就在旁邊|問路與交通
+C'est tout près|非常近|問路與交通
+On peut y aller à pied ?|可以走路去嗎？|問路與交通
+Allez tout droit|請直走|問路與交通
+Tournez à gauche|請左轉|問路與交通
+Tournez à droite au feu|在紅綠燈處右轉|問路與交通
+Prenez la première rue à droite|在第一條街右轉|問路與交通
+Traversez le pont|過橋|問路與交通
+Continuez jusqu'au carrefour|繼續走到十字路口|問路與交通
+Vous êtes sur la bonne route|您走的路是對的|問路與交通
+Vous vous êtes trompé de direction|您走錯方向了|問路與交通
+au rond-point|在圓環|問路與交通
+au feu rouge|在紅燈處|問路與交通
+traverser la rue|過馬路|問路與交通
+Un aller simple pour Lyon|一張到里昂的單程票|問路與交通
+Un aller-retour pour Paris|一張到巴黎的來回票|問路與交通
+composter son billet|打票|問路與交通
+première classe|頭等艙；頭等車廂|問路與交通
+deuxième classe|二等車廂|問路與交通
+À quelle heure part le train ?|火車幾點開？|問路與交通
+À quelle heure arrive le bus ?|公車幾點到？|問路與交通
+Le train a du retard|火車誤點|問路與交通
+De quel quai part le train ?|火車從哪個月台出發？|問路與交通
+Où est l'arrêt de bus ?|公車站在哪裡？|問路與交通
+Quelle ligne dois-je prendre ?|我該搭哪一條線？|問路與交通
+Il faut changer à Châtelet|要在夏特雷站轉車|問路與交通
+Vous descendez à la prochaine ?|您下一站下車嗎？|問路與交通
+Je descends ici|我在這裡下車|問路與交通
+C'est quel arrêt ?|這是哪一站？|問路與交通
+monter dans le bus|上公車|問路與交通
+descendre du train|下火車|問路與交通
+avoir une correspondance|要轉乘|問路與交通
+manquer sa correspondance|錯過轉乘|問路與交通
+Cette place est libre ?|這個位子有人嗎？|問路與交通
+Cette place est prise|這個位子有人了|問路與交通
+Appelez-moi un taxi, s'il vous plaît|請幫我叫計程車|問路與交通
+À cette adresse, s'il vous plaît|請到這個地址|問路與交通
+Arrêtez-vous ici, s'il vous plaît|請停在這裡|問路與交通
+louer une voiture|租車|問路與交通
+être coincé dans les embouteillages|卡在車陣中|問路與交通
+se garer en double file|並排停車|問路與交通
+crever un pneu|爆胎|問路與交通
+Ma voiture est en panne|我的車拋錨了|問路與交通
+conduire prudemment|小心駕駛|問路與交通
+excès de vitesse|超速|問路與交通
+mettre sa ceinture|繫安全帶|問路與交通
+brûler un feu rouge|闖紅燈|問路與交通
+en train|搭火車|問路與交通
+à vélo|騎腳踏車|問路與交通
+à pied|走路|問路與交通
+Je voudrais réserver une chambre|我想訂一間房|旅行與住宿
+J'ai réservé une chambre|我訂了一間房|旅行與住宿
+J'ai une réservation au nom de Martin|我用 Martin 的名字訂了位|旅行與住宿
+Avez-vous une chambre libre ?|您有空房嗎？|旅行與住宿
+avec salle de bains|附浴室|旅行與住宿
+pour deux nuits|住兩晚|旅行與住宿
+Le petit déjeuner est compris ?|含早餐嗎？|旅行與住宿
+Quel est le prix par nuit ?|一晚多少錢？|旅行與住宿
+L'hôtel est complet|飯店客滿|旅行與住宿
+À quelle heure faut-il libérer la chambre ?|幾點要退房？|旅行與住宿
+Où est l'ascenseur ?|電梯在哪裡？|旅行與住宿
+La clé de la chambre, s'il vous plaît|請給我房間鑰匙|旅行與住宿
+Il n'y a pas d'eau chaude|沒有熱水|旅行與住宿
+La climatisation ne marche pas|冷氣壞了|旅行與住宿
+Quel est le mot de passe du wifi ?|無線網路密碼是什麼？|旅行與住宿
+enregistrer ses bagages|託運行李|旅行與住宿
+récupérer ses bagages|領行李|旅行與住宿
+J'ai perdu ma valise|我的行李箱不見了|旅行與住宿
+Mon bagage n'est pas arrivé|我的行李沒到|旅行與住宿
+passer la douane|過海關|旅行與住宿
+passer la sécurité|過安檢|旅行與住宿
+Avez-vous quelque chose à déclarer ?|您有東西要申報嗎？|旅行與住宿
+Rien à déclarer|沒有要申報的|旅行與住宿
+Le vol est annulé|班機取消|旅行與住宿
+Le vol est retardé|班機延誤|旅行與住宿
+Votre passeport, s'il vous plaît|請出示護照|旅行與住宿
+demander un visa|申請簽證|旅行與住宿
+visiter un musée|參觀博物館|旅行與住宿
+visiter un monument|參觀古蹟|旅行與住宿
+À quelle heure ferme le musée ?|博物館幾點關門？|旅行與住宿
+C'est gratuit pour les étudiants ?|學生免費嗎？|旅行與住宿
+Y a-t-il un tarif étudiant ?|有學生票嗎？|旅行與住宿
+Vous pouvez nous prendre en photo ?|您可以幫我們拍照嗎？|旅行與住宿
+hors des sentiers battus|非主流的；避開人潮的|旅行與住宿
+partir à l'aventure|去冒險|旅行與住宿
+faire du tourisme|觀光|旅行與住宿
+voyager léger|輕裝旅行|旅行與住宿
+voyager seul|獨自旅行|旅行與住宿
+voyager à l'étranger|出國旅行|旅行與住宿
+être dépaysé|身處異地感到新鮮或不習慣|旅行與住宿
+partir en week-end|週末出遊|旅行與住宿
+partir en croisière|搭郵輪旅遊|旅行與住宿
+planter la tente|搭帳篷|旅行與住宿
+Je voudrais réserver une table|我想訂位|餐廳與飲食
+Vous avez réservé ?|您有訂位嗎？|餐廳與飲食
+La carte, s'il vous plaît|請給我菜單|餐廳與飲食
+Vous avez choisi ?|您選好了嗎？|餐廳與飲食
+Je n'ai pas encore choisi|我還沒選好|餐廳與飲食
+Qu'est-ce que vous me conseillez ?|您推薦什麼？|餐廳與飲食
+Quel est le plat du jour ?|今日特餐是什麼？|餐廳與飲食
+Je vais prendre le menu|我要點套餐|餐廳與飲食
+Je voudrais un café|我想要一杯咖啡|餐廳與飲食
+Je prends la même chose|我點一樣的|餐廳與飲食
+Et comme boisson ?|要喝什麼飲料？|餐廳與飲食
+Une carafe d'eau, s'il vous plaît|請給我一壺水（免費自來水）|餐廳與飲食
+en entrée|作為前菜|餐廳與飲食
+comme plat principal|作為主菜|餐廳與飲食
+comme dessert|作為甜點|餐廳與飲食
+Quelle cuisson pour la viande ?|肉要幾分熟？|餐廳與飲食
+bien cuit|全熟|餐廳與飲食
+à point|五分熟|餐廳與飲食
+Je suis allergique aux arachides|我對花生過敏|餐廳與飲食
+Je suis végétarien|我吃素（男性）|餐廳與飲食
+Je suis végétarienne|我吃素（女性）|餐廳與飲食
+Je ne mange pas de viande|我不吃肉|餐廳與飲食
+Je ne mange pas de porc|我不吃豬肉|餐廳與飲食
+sans sucre|無糖|餐廳與飲食
+pas trop épicé|不要太辣|餐廳與飲食
+C'est délicieux|很美味|餐廳與飲食
+C'est très bon|很好吃|餐廳與飲食
+Ça sent bon|聞起來很香|餐廳與飲食
+C'est copieux|份量很足|餐廳與飲食
+Ça a l'air bon|看起來很好吃|餐廳與飲食
+Vous avez terminé ?|您用完了嗎？|餐廳與飲食
+J'ai bien mangé|我吃得很滿足|餐廳與飲食
+Je n'ai plus faim|我不餓了|餐廳與飲食
+J'ai trop mangé|我吃太多了|餐廳與飲食
+L'addition, s'il vous plaît|買單，謝謝|餐廳與飲食
+On partage l'addition|我們分攤帳單|餐廳與飲食
+C'est moi qui invite|我請客|餐廳與飲食
+Je t'invite|我請你|餐廳與飲食
+Gardez la monnaie|不用找了|餐廳與飲食
+Le service est compris ?|含服務費嗎？|餐廳與飲食
+sur place ou à emporter ?|內用還是外帶？|餐廳與飲食
+à emporter|外帶|餐廳與飲食
+Encore un peu de pain ?|還要一點麵包嗎？|餐廳與飲食
+Un peu plus, s'il vous plaît|請再多一點|餐廳與飲食
+Passe-moi le sel, s'il te plaît|請把鹽遞給我|餐廳與飲食
+Goûte-moi ça|嚐嚐這個|餐廳與飲食
+fait maison|自製的；手工的|餐廳與飲食
+manger équilibré|飲食均衡|餐廳與飲食
+manger sur le pouce|隨便吃吃、匆匆吃點東西|餐廳與飲食
+manger comme quatre|食量驚人|餐廳與飲食
+manger comme un oiseau|吃得很少|餐廳與飲食
+manger au restaurant|上館子|餐廳與飲食
+manger dehors|外食|餐廳與飲食
+boire un coup|喝一杯（口語）|餐廳與飲食
+boire comme un trou|狂飲|餐廳與飲食
+sauter un repas|少吃一餐|餐廳與飲食
+suivre une recette|照食譜做|餐廳與飲食
+couper en deux|切成兩半|餐廳與飲食
+faire fondre le beurre|融化奶油|餐廳與飲食
+faire revenir les oignons|炒香洋蔥|餐廳與飲食
+à feu doux|小火|餐廳與飲食
+à feu vif|大火|餐廳與飲食
+laisser mijoter|小火慢燉|餐廳與飲食
+mettre au four|放進烤箱|餐廳與飲食
+préchauffer le four|預熱烤箱|餐廳與飲食
+Je peux vous renseigner ?|需要我為您說明嗎？|購物與金錢
+Je regarde seulement|我只是看看|購物與金錢
+Je cherche un cadeau|我在找禮物|購物與金錢
+Je voudrais essayer cette robe|我想試穿這件洋裝|購物與金錢
+Où sont les cabines d'essayage ?|試衣間在哪裡？|購物與金錢
+Quelle est votre taille ?|您穿什麼尺寸？|購物與金錢
+Quelle est votre pointure ?|您穿幾號鞋？|購物與金錢
+Je fais du 38|我穿38號|購物與金錢
+Vous avez la taille au-dessus ?|有大一號的嗎？|購物與金錢
+Vous avez la taille en dessous ?|有小一號的嗎？|購物與金錢
+Vous l'avez dans une autre couleur ?|有別的顏色嗎？|購物與金錢
+Ça te va bien|很適合你|購物與金錢
+Ça vous va très bien|非常適合您|購物與金錢
+C'est trop cher|太貴了|購物與金錢
+C'est bon marché|很便宜|購物與金錢
+C'est donné !|簡直像用送的！|購物與金錢
+Vous avez moins cher ?|有便宜一點的嗎？|購物與金錢
+Vous pouvez me faire un prix ?|可以算便宜一點嗎？|購物與金錢
+Je le prends|我買這個（陽性）|購物與金錢
+Je vais réfléchir|我再考慮看看|購物與金錢
+Ce sera tout ?|就這些嗎？|購物與金錢
+Ce sera tout, merci|就這些，謝謝|購物與金錢
+Et avec ceci ?|還需要什麼嗎？（店員用語）|購物與金錢
+Vous payez comment ?|您怎麼付款？|購物與金錢
+payer en espèces|付現|購物與金錢
+payer par carte|刷卡|購物與金錢
+payer en plusieurs fois|分期付款|購物與金錢
+payer les yeux de la tête|付出天價|購物與金錢
+Vous acceptez la carte ?|可以刷卡嗎？|購物與金錢
+Vous avez de la monnaie ?|您有零錢嗎？|購物與金錢
+Je n'ai pas de monnaie|我沒有零錢|購物與金錢
+Le ticket de caisse, s'il vous plaît|請給我收據|購物與金錢
+Vous pouvez faire un paquet cadeau ?|可以包成禮物嗎？|購物與金錢
+C'est pour offrir|是要送人的|購物與金錢
+passer à la caisse|去結帳|購物與金錢
+être en solde|特價中|購物與金錢
+à moitié prix|半價|購物與金錢
+à prix réduit|特價|購物與金錢
+acheter en ligne|網購|購物與金錢
+acheter d'occasion|買二手貨|購物與金錢
+acheter les yeux fermés|閉著眼睛買、毫不猶豫地買|購物與金錢
+échanger un article|換貨|購物與金錢
+se faire rembourser|退款|購物與金錢
+en rupture de stock|缺貨|購物與金錢
+faire du lèche-vitrine|逛街看櫥窗|購物與金錢
+retirer de l'argent|提款|購物與金錢
+déposer de l'argent|存款|購物與金錢
+ouvrir un compte bancaire|開銀行帳戶|購物與金錢
+changer de l'argent|換錢|購物與金錢
+dépenser sans compter|花錢如流水|購物與金錢
+jeter l'argent par les fenêtres|揮霍金錢|購物與金錢
+Ça coûte les yeux de la tête|這貴得要命|購物與金錢
+Ça coûte un bras|這貴得離譜|購物與金錢
+rouler sur l'or|非常富有|購物與金錢
+joindre les deux bouts|勉強維持收支平衡|購物與金錢
+vivre au-dessus de ses moyens|入不敷出|購物與金錢
+emprunter de l'argent|借錢（借入）|購物與金錢
+prêter de l'argent|借錢（借出）|購物與金錢
+rembourser une dette|還債|購物與金錢
+être endetté|負債|購物與金錢
+payer ses impôts|繳稅|購物與金錢
+payer le loyer|付房租|購物與金錢
+Je ne me sens pas bien|我覺得不舒服|身體與健康
+Je suis malade|我生病了|身體與健康
+J'ai mal à la tête|我頭痛|身體與健康
+J'ai mal au ventre|我肚子痛|身體與健康
+J'ai mal à la gorge|我喉嚨痛|身體與健康
+J'ai mal aux dents|我牙齒痛|身體與健康
+J'ai mal au dos|我背痛|身體與健康
+J'ai mal ici|我這裡痛|身體與健康
+J'ai de la fièvre|我發燒了|身體與健康
+J'ai un rhume|我感冒了|身體與健康
+J'ai la grippe|我得了流感|身體與健康
+J'ai le nez qui coule|我流鼻水|身體與健康
+J'ai le nez bouché|我鼻塞|身體與健康
+Je tousse beaucoup|我一直咳嗽|身體與健康
+J'ai des vertiges|我頭暈|身體與健康
+J'ai mal au cœur|我想吐|身體與健康
+J'ai envie de vomir|我想吐|身體與健康
+Je me suis coupé le doigt|我割到手指|身體與健康
+Je me suis tordu la cheville|我扭到腳踝|身體與健康
+Je me suis cassé le bras|我摔斷手臂|身體與健康
+J'ai des courbatures|我全身痠痛|身體與健康
+J'ai la diarrhée|我拉肚子|身體與健康
+Où avez-vous mal ?|您哪裡痛？|身體與健康
+Depuis quand êtes-vous malade ?|您病多久了？|身體與健康
+Avez-vous des allergies ?|您有過敏嗎？|身體與健康
+Je suis allergique à la pénicilline|我對盤尼西林過敏|身體與健康
+Je voudrais un rendez-vous avec le médecin|我想預約看醫生|身體與健康
+Appelez un médecin !|叫醫生！|身體與健康
+Appelez une ambulance !|叫救護車！|身體與健康
+Y a-t-il une pharmacie près d'ici ?|這附近有藥局嗎？|身體與健康
+Avez-vous quelque chose contre la toux ?|您有治咳嗽的藥嗎？|身體與健康
+trois fois par jour après les repas|每日三次，飯後服用|身體與健康
+à jeun|空腹|身體與健康
+se faire vacciner|接種疫苗|身體與健康
+se faire opérer|動手術|身體與健康
+se faire soigner|接受治療|身體與健康
+guérir d'une maladie|病癒|身體與健康
+reprendre des forces|恢復體力|身體與健康
+rester au lit|臥床休息|身體與健康
+transpirer à grosses gouttes|大汗淋漓|身體與健康
+avoir la chair de poule|起雞皮疙瘩|身體與健康
+avoir des fourmis dans les jambes|腿麻|身體與健康
+avoir mal partout|全身痠痛|身體與健康
+avoir une santé de fer|身體強壯|身體與健康
+avoir une santé fragile|體弱多病|身體與健康
+avoir le souffle court|氣喘吁吁|身體與健康
+être enceinte de trois mois|懷孕三個月|身體與健康
+fumer comme un pompier|菸抽得很兇|身體與健康
+dormir à poings fermés|睡得很熟|身體與健康
+dormir comme un loir|睡得很沉|身體與健康
+dormir sur ses deux oreilles|高枕無憂|身體與健康
+ne pas fermer l'œil de la nuit|整夜沒闔眼|身體與健康
+garder la ligne|保持身材|身體與健康
+perdre quelques kilos|瘦幾公斤|身體與健康
+retenir sa respiration|憋氣|身體與健康
+aller à l'université|上大學|學校與學習
+entrer à l'université|進大學|學校與學習
+faire ses études à l'étranger|留學|學校與學習
+suivre un cours|修一門課|學校與學習
+suivre des cours de français|上法文課|學校與學習
+sécher les cours|翹課|學校與學習
+assister à un cours|聽課|學校與學習
+réviser pour un examen|為考試複習|學校與學習
+préparer un examen|準備考試|學校與學習
+réussir son bac|通過高中會考|學校與學習
+redoubler une année|留級|學校與學習
+obtenir un diplôme|取得文憑|學校與學習
+obtenir une bourse|獲得獎學金|學校與學習
+avoir de bonnes notes|成績好|學校與學習
+avoir la moyenne|及格（達平均分）|學校與學習
+avoir cours|有課|學校與學習
+Je n'ai pas cours aujourd'hui|我今天沒課|學校與學習
+rendre un devoir|交作業|學校與學習
+corriger les fautes|改正錯誤|學校與學習
+apprendre une langue|學語言|學校與學習
+chercher un mot dans le dictionnaire|查字典|學校與學習
+enrichir son vocabulaire|增加字彙量|學校與學習
+conjuguer un verbe|變化動詞|學校與學習
+Ouvrez votre livre à la page dix|請打開課本第十頁|學校與學習
+Écoutez et répétez|請聽並跟著唸|學校與學習
+Lisez le texte à voix haute|請大聲朗讀課文|學校與學習
+Complétez les phrases|請完成句子|學校與學習
+Cochez la bonne réponse|請勾選正確答案|學校與學習
+Répondez aux questions|請回答問題|學校與學習
+Travaillez par deux|請兩人一組練習|學校與學習
+Levez la main|請舉手|學校與學習
+Faites silence, s'il vous plaît|請保持安靜|學校與學習
+Avez-vous des questions ?|有問題嗎？|學校與學習
+J'ai une question|我有問題|學校與學習
+J'ai oublié mon livre|我忘了帶課本|學校與學習
+J'ai oublié de faire mes devoirs|我忘了寫作業|學校與學習
+Pouvez-vous expliquer encore une fois ?|您可以再解釋一次嗎？|學校與學習
+C'est pour quand ?|什麼時候要交？|學校與學習
+Au tableau !|到黑板前來！|學校與學習
+C'est compliqué|這很複雜|學校與學習
+C'est du chinois pour moi|我完全看不懂|學校與學習
+C'est un jeu d'enfant|輕而易舉|學校與學習
+C'est simple comme bonjour|非常簡單|學校與學習
+être premier de la classe|全班第一名|學校與學習
+faire l'école buissonnière|逃學|學校與學習
+se creuser la tête|絞盡腦汁|學校與學習
+écrire une rédaction|寫作文|學校與學習
+rédiger un mémoire|寫碩士論文|學校與學習
+prendre des cours particuliers|上家教課|學校與學習
+lever la main|舉手|學校與學習
+se concentrer sur|專心於|學校與學習
+chercher du travail|找工作|工作與職場
+passer un entretien d'embauche|參加求職面試|工作與職場
+envoyer son CV|寄履歷|工作與職場
+signer un contrat|簽約|工作與職場
+travailler à plein temps|全職工作|工作與職場
+travailler à mi-temps|半職工作|工作與職場
+travailler à temps partiel|兼職|工作與職場
+travailler en équipe|團隊合作|工作與職場
+travailler à son compte|自己當老闆|工作與職場
+travailler d'arrache-pied|拚命工作|工作與職場
+travailler comme un fou|瘋狂工作|工作與職場
+travailler au noir|打黑工|工作與職場
+faire du télétravail|遠距工作|工作與職場
+être débordé de travail|工作忙不過來|工作與職場
+être licencié|被解僱|工作與職場
+être embauché|被錄用|工作與職場
+être promu|升職|工作與職場
+être payé au mois|領月薪|工作與職場
+obtenir une promotion|獲得升遷|工作與職場
+demander une augmentation|要求加薪|工作與職場
+démissionner de son poste|辭職|工作與職場
+prendre un congé|請假|工作與職場
+respecter les délais|遵守期限|工作與職場
+organiser une réunion|籌辦會議|工作與職場
+reporter une réunion|將會議延期|工作與職場
+prendre la parole en public|公開發言|工作與職場
+monter une entreprise|創業|工作與職場
+créer son entreprise|創立自己的公司|工作與職場
+gérer une équipe|管理團隊|工作與職場
+relever un défi|迎接挑戰|工作與職場
+atteindre son but|達成目標|工作與職場
+atteindre un objectif|達成目標|工作與職場
+mener un projet|主導專案|工作與職場
+remplir un dossier|填寫申請資料|工作與職場
+gagner sa croûte|養家糊口（口語）|工作與職場
+métro, boulot, dodo|通勤、上班、睡覺（日復一日）|工作與職場
+pistonner quelqu'un|替某人走後門（口語）|工作與職場
+monter en grade|升級；晉升|工作與職場
+Allô, qui est à l'appareil ?|喂，請問哪位？|電話、信件與網路
+C'est Marie à l'appareil|我是瑪麗（電話中）|電話、信件與網路
+Je voudrais parler à Monsieur Dupont|我想找杜邦先生|電話、信件與網路
+Ne quittez pas|請別掛斷|電話、信件與網路
+Je vous le passe|我幫您轉接給他|電話、信件與網路
+Il n'est pas là|他不在|電話、信件與網路
+Il est en ligne|他在通話中|電話、信件與網路
+La ligne est occupée|電話占線中|電話、信件與網路
+Vous pouvez rappeler plus tard ?|您可以晚點再打來嗎？|電話、信件與網路
+Je te rappelle|我再打給你|電話、信件與網路
+Je vous rappellerai|我會再回電給您|電話、信件與網路
+Voulez-vous laisser un message ?|您要留言嗎？|電話、信件與網路
+Vous vous êtes trompé de numéro|您打錯了|電話、信件與網路
+Je vous entends mal|我聽不太清楚您說的話|電話、信件與網路
+Ça a coupé|電話斷了|電話、信件與網路
+Je n'ai plus de batterie|我沒電了|電話、信件與網路
+Je n'ai pas de réseau|我沒有訊號|電話、信件與網路
+raccrocher au nez de quelqu'un|掛某人電話|電話、信件與網路
+décrocher le téléphone|接起電話|電話、信件與網路
+mettre sur haut-parleur|開擴音|電話、信件與網路
+envoyer un message|傳訊息|電話、信件與網路
+envoyer un SMS|傳簡訊|電話、信件與網路
+envoyer un courriel|寄電子郵件|電話、信件與網路
+envoyer une pièce jointe|寄附件|電話、信件與網路
+répondre à un mail|回覆電子郵件|電話、信件與網路
+Cher Monsieur|敬愛的先生（信件開頭）|電話、信件與網路
+Chère Madame|敬愛的女士（信件開頭）|電話、信件與網路
+Madame, Monsieur|敬啟者|電話、信件與網路
+Cordialement|謹此致意（信尾）|電話、信件與網路
+Bien à vous|此致（信尾）|電話、信件與網路
+Bien cordialement|敬祝安好（信尾）|電話、信件與網路
+Je vous prie d'agréer mes salutations distinguées|謹致上崇高的敬意（正式信尾）|電話、信件與網路
+Grosses bises|親一個（親友信尾）|電話、信件與網路
+Je t'embrasse|親你一下（親友信尾）|電話、信件與網路
+Amicalement|友好地祝福（信尾）|電話、信件與網路
+Veuillez trouver ci-joint mon CV|隨信附上我的履歷|電話、信件與網路
+Suite à votre annonce|看到您的廣告後來信|電話、信件與網路
+Dans l'attente de votre réponse|靜候您的回覆|電話、信件與網路
+en pièce jointe|在附件中|電話、信件與網路
+poster une lettre|寄信|電話、信件與網路
+par avion|航空郵寄|電話、信件與網路
+par courrier|以郵寄方式|電話、信件與網路
+surfer sur Internet|上網|電話、信件與網路
+naviguer sur Internet|瀏覽網路|電話、信件與網路
+partager une publication|分享貼文|電話、信件與網路
+s'abonner à une chaîne|訂閱頻道|電話、信件與網路
+suivre quelqu'un sur Instagram|在 IG 上追蹤某人|電話、信件與網路
+mettre un « j'aime »|按讚|電話、信件與網路
+télécharger une application|下載應用程式|電話、信件與網路
+mettre à jour une application|更新應用程式|電話、信件與網路
+se connecter à Internet|連上網路|電話、信件與網路
+cliquer sur le lien|點擊連結|電話、信件與網路
+Mon ordinateur est en panne|我的電腦壞了|電話、信件與網路
+Ça ne marche pas|這不能用；行不通|電話、信件與網路
+sauvegarder un fichier|儲存檔案|電話、信件與網路
+Quel temps fait-il ?|天氣怎麼樣？|天氣與自然
+Il pleut|下雨了|天氣與自然
+Il pleut des cordes|傾盆大雨|天氣與自然
+Il pleut à verse|下大雨|天氣與自然
+Il neige|下雪了|天氣與自然
+Il y a du vent|有風|天氣與自然
+Il y a du soleil|有太陽|天氣與自然
+Il y a des nuages|有雲|天氣與自然
+Il y a du brouillard|有霧|天氣與自然
+Il y a de l'orage|有雷雨|天氣與自然
+Il fait 30 degrés|氣溫三十度|天氣與自然
+Il fait un froid de canard|冷得要命|天氣與自然
+Il fait une chaleur étouffante|悶熱難耐|天氣與自然
+Le ciel est bleu|天空很藍|天氣與自然
+Le ciel est couvert|天空陰陰的|天氣與自然
+Il gèle|結冰了|天氣與自然
+trier les déchets|垃圾分類|天氣與自然
+adopter un chien|領養狗|天氣與自然
+à marée basse|退潮時|天氣與自然
+à marée haute|漲潮時|天氣與自然
+économiser l'eau|節約用水|天氣與自然
+éteindre la lumière|關燈|天氣與自然
+allumer la lumière|開燈|天氣與自然
+se réveiller de bonne heure|很早醒來|家庭與日常生活
+se lever de table|離席|家庭與日常生活
+s'habiller chaudement|穿得暖和|家庭與日常生活
+se maquiller légèrement|畫淡妝|家庭與日常生活
+se préparer à partir|準備出門|家庭與日常生活
+se reposer un peu|休息一下|家庭與日常生活
+se coucher de bonne heure|早早上床|家庭與日常生活
+mettre ses chaussures|穿鞋|家庭與日常生活
+enlever ses chaussures|脫鞋|家庭與日常生活
+fermer à clé|鎖上|家庭與日常生活
+oublier ses clés|忘記帶鑰匙|家庭與日常生活
+regarder la télévision|看電視|家庭與日常生活
+écouter de la musique|聽音樂|家庭與日常生活
+rester à la maison|待在家|家庭與日常生活
+passer la serpillière|拖地|家庭與日常生活
+faire la poussière|撣灰塵|家庭與日常生活
+vider le lave-vaisselle|清空洗碗機|家庭與日常生活
+étendre le linge|晾衣服|家庭與日常生活
+louer un appartement|租公寓|家庭與日常生活
+déménager à Paris|搬到巴黎|家庭與日常生活
+emménager dans un nouvel appartement|搬進新公寓|家庭與日常生活
+fonder une famille|成家|家庭與日常生活
+élever des enfants|養育孩子|家庭與日常生活
+bien s'entendre en famille|家庭和睦|家庭與日常生活
+demander en mariage|求婚|家庭與日常生活
+tromper son mari|對丈夫不忠|家庭與日常生活
+vivre ensemble|同居|家庭與日常生活
+vivre en colocation|與人合租|家庭與日常生活
+Le dîner est prêt|晚餐好了|家庭與日常生活
+À table !|吃飯了！|家庭與日常生活
+Viens ici|過來|家庭與日常生活
+Attends-moi|等我|家庭與日常生活
+Assieds-toi|坐下|家庭與日常生活
+Lève-toi|起來|家庭與日常生活
+Réveille-toi|醒醒|家庭與日常生活
+Tais-toi|閉嘴|家庭與日常生活
+Arrête !|停！|家庭與日常生活
+Arrête de crier|別叫了|家庭與日常生活
+Regarde !|看！|家庭與日常生活
+Écoute-moi|聽我說|家庭與日常生活
+Fais voir|給我看看|家庭與日常生活
+Laisse-moi voir|讓我看看|家庭與日常生活
+Laisse-moi réfléchir|讓我想想|家庭與日常生活
+Fais vite|快點|家庭與日常生活
+Sois sage|乖一點|家庭與日常生活
+Sois prudent|小心一點（對男性）|家庭與日常生活
+Sois gentil avec ta sœur|對你妹妹好一點|家庭與日常生活
+Viens avec moi|跟我來|家庭與日常生活
+Suis-moi|跟我來；跟著我|家庭與日常生活
+Suivez-moi|請跟我來|家庭與日常生活
+Je reviens tout de suite|我馬上回來|家庭與日常生活
+J'arrive !|我來了！|家庭與日常生活
+Je suis là|我在這裡|家庭與日常生活
+C'est moi|是我|家庭與日常生活
+Qui est là ?|是誰？（敲門時）|家庭與日常生活
+C'est ouvert|門是開的|家庭與日常生活
+C'est fermé|關門了|家庭與日常生活
+C'est occupé|有人使用中|家庭與日常生活
+Je suis occupé|我在忙（男性）|家庭與日常生活
+Te voilà !|你來了！|家庭與日常生活
+Nous y voilà|我們到了；終於談到重點|家庭與日常生活
+C'est parti !|開始囉！|家庭與日常生活
+C'est fini|結束了|家庭與日常生活
+C'est prêt|好了；準備好了|家庭與日常生活
+Ça suffit !|夠了！|家庭與日常生活
+C'est trop|太多了|家庭與日常生活
+C'est tout|就這樣|家庭與日常生活
+Un peu de patience|有點耐心|家庭與日常生活
+Encore un effort|再加把勁|家庭與日常生活
+Fais comme tu veux|你想怎樣就怎樣|家庭與日常生活
+Ça ne te regarde pas|這不關你的事|家庭與日常生活
+Ce n'est pas ton affaire|這不是你的事|家庭與日常生活
+Occupe-toi de tes affaires|管好你自己的事|家庭與日常生活
+Mêle-toi de tes oignons|少管閒事（口語）|家庭與日常生活
+C'est la vie|這就是人生|家庭與日常生活
+C'est comme ça|就是這樣|家庭與日常生活
+On verra bien|走著瞧吧|家庭與日常生活
+On ne sait jamais|世事難料|家庭與日常生活
+Tu verras|你等著看|家庭與日常生活
+Je te le promets|我向你保證|家庭與日常生活
+Je te jure|我發誓|家庭與日常生活
+Fais-moi confiance|相信我|家庭與日常生活
+Compte sur moi|包在我身上|家庭與日常生活
+Tu peux compter sur moi|你可以指望我|家庭與日常生活
+Dis-moi tout|全都告訴我|家庭與日常生活
+Raconte !|快說來聽聽！|家庭與日常生活
+Tu me rappelles quelqu'un|你讓我想起某個人|家庭與日常生活
+Bien fait pour toi !|你活該！|家庭與日常生活
+À toi de jouer|輪到你了；看你的了|家庭與日常生活
+À ton tour|輪到你了|家庭與日常生活
+C'est mon tour|輪到我了|家庭與日常生活
+Chacun son tour|一個一個輪流|家庭與日常生活
+Tu es libre ce soir ?|你今晚有空嗎？|邀約與休閒
+Tu fais quoi ce week-end ?|你這週末要做什麼？（口語）|邀約與休閒
+Ça te dirait d'aller au cinéma ?|你想不想去看電影？|邀約與休閒
+On se voit demain ?|我們明天見面嗎？|邀約與休閒
+On se retrouve où ?|我們在哪裡碰面？|邀約與休閒
+On se retrouve à quelle heure ?|我們幾點碰面？|邀約與休閒
+Si on allait au restaurant ?|我們去餐廳吃飯如何？|邀約與休閒
+Tu veux venir avec nous ?|你要跟我們一起來嗎？|邀約與休閒
+Avec grand plaisir|非常樂意|邀約與休閒
+Bonne idée !|好主意！|邀約與休閒
+C'est une bonne idée|這是個好主意|邀約與休閒
+Pourquoi pas demain ?|何不明天？|邀約與休閒
+Je ne peux pas, je suis pris|我不行，我有事（男性）|邀約與休閒
+Je suis désolé, j'ai un empêchement|抱歉，我臨時有事|邀約與休閒
+Une autre fois peut-être|也許下次吧|邀約與休閒
+Ce n'est que partie remise|只是改天而已|邀約與休閒
+annuler un rendez-vous|取消約會|邀約與休閒
+fixer un rendez-vous|敲定會面|邀約與休閒
+inviter des amis à dîner|邀朋友吃晚餐|邀約與休閒
+aller à une fête|去派對|邀約與休閒
+jouer un morceau|彈奏一首曲子|邀約與休閒
+chanter faux|唱歌走音|邀約與休閒
+chanter juste|唱歌音準|邀約與休閒
+battre un record|打破紀錄|邀約與休閒
+remporter la victoire|獲得勝利|邀約與休閒
+remporter un titre|贏得頭銜|邀約與休閒
+s'entraîner tous les jours|每天訓練|邀約與休閒
+marquer un but|射門得分|邀約與休閒
+Qu'est-ce que tu aimes faire ?|你喜歡做什麼？|邀約與休閒
+J'adore voyager|我超愛旅行|邀約與休閒
+J'aime bien cuisiner|我滿喜歡做菜|邀約與休閒
+Je n'aime pas du tout|我一點都不喜歡|邀約與休閒
+Ça me plaît|我喜歡這個|邀約與休閒
+Ça ne me dit rien|我沒興趣；我沒印象|邀約與休閒
+Je préfère le thé au café|比起咖啡我更喜歡茶|邀約與休閒
+J'ai envie de sortir|我想出門|邀約與休閒
+J'ai hâte d'y être|我等不及要到那天了|邀約與休閒
+J'ai passé un bon moment|我玩得很開心|邀約與休閒
+C'était génial|那真是太棒了|邀約與休閒
+Je me suis bien amusé|我玩得很開心（男性）|邀約與休閒
+Il est grand et mince|他又高又瘦|人物描述
+Elle est petite et blonde|她個子小、金髮|人物描述
+Il a les yeux bleus|他有藍眼睛|人物描述
+Elle a les cheveux longs|她留長髮|人物描述
+Il porte des lunettes|他戴眼鏡|人物描述
+de taille moyenne|中等身材|人物描述
+bien habillé|穿著得體|人物描述
+mal rasé|鬍子沒刮乾淨|人物描述
+une personne âgée|長者|人物描述
+un bon vivant|懂得享受生活的人|人物描述
+un bourreau de travail|工作狂|人物描述
+un rat de bibliothèque|書呆子|人物描述
+un oiseau de nuit|夜貓子|人物描述
+un couche-tard|晚睡的人|人物描述
+un lève-tôt|早起的人|人物描述
+une tête de mule|固執的人|人物描述
+une mauvaise langue|愛說人壞話的人|人物描述
+un boute-en-train|開心果|人物描述
+un casse-pieds|討厭鬼（口語）|人物描述
+un trouble-fête|掃興的人|人物描述
+un faux ami|假朋友；形似而義異的字|人物描述
+un bras droit|得力助手|人物描述
+un cordon bleu|廚藝高超的人|人物描述
+un enfant gâté|被寵壞的孩子|人物描述
+un pauvre type|可憐蟲；沒用的傢伙|人物描述
+une langue de vipère|毒舌的人|人物描述
+une poule mouillée|膽小鬼|人物描述
+une tête en l'air|迷糊的人|人物描述
+un mouton noir|害群之馬；異類|人物描述
+un loup solitaire|獨行俠|人物描述
+la brebis galeuse|害群之馬|人物描述
+la crème de la crème|菁英中的菁英|人物描述
+se ressembler comme deux gouttes d'eau|長得一模一樣|人物描述
+être le portrait craché de son père|和父親長得一模一樣|人物描述
+tout compte fait|總而言之；經全盤考量|連接詞與副詞片語
+pour commencer|首先|連接詞與副詞片語
+pour conclure|作為結論|連接詞與副詞片語
+en conclusion|總結來說|連接詞與副詞片語
+en bref|簡言之|連接詞與副詞片語
+en un mot|一言以蔽之|連接詞與副詞片語
+en somme|總之|連接詞與副詞片語
+en gros|大致上|連接詞與副詞片語
+en fin de compte|歸根究柢|連接詞與副詞片語
+au bout du compte|終究|連接詞與副詞片語
+au final|最後；結果|連接詞與副詞片語
+après tout|畢竟|連接詞與副詞片語
+de toute façon|無論如何|連接詞與副詞片語
+en tout cas|總之；無論如何|連接詞與副詞片語
+en tous les cas|不管怎樣|連接詞與副詞片語
+dans tous les cas|在任何情況下|連接詞與副詞片語
+quoi qu'il en soit|無論如何|連接詞與副詞片語
+quoi qu'il arrive|不管發生什麼事|連接詞與副詞片語
+coûte que coûte|不惜一切代價|連接詞與副詞片語
+à tout prix|無論如何都要|連接詞與副詞片語
+d'une part|一方面|連接詞與副詞片語
+d'autre part|另一方面|連接詞與副詞片語
+d'un côté|一方面|連接詞與副詞片語
+de l'autre côté de|在……的另一邊|連接詞與副詞片語
+par contre|相反地（口語較多）|連接詞與副詞片語
+en revanche|相反地|連接詞與副詞片語
+au contraire|相反|連接詞與副詞片語
+bien au contraire|恰恰相反|連接詞與副詞片語
+par rapport à|相較於|連接詞與副詞片語
+en comparaison avec|與……相比|連接詞與副詞片語
+à la différence de|不同於|連接詞與副詞片語
+malgré tout|儘管如此|連接詞與副詞片語
+malgré la pluie|儘管下雨|連接詞與副詞片語
+tout de même|還是；畢竟|連接詞與副詞片語
+même si|即使|連接詞與副詞片語
+bien que|雖然（接虛擬式）|連接詞與副詞片語
+alors que|然而；當……時|連接詞與副詞片語
+car il pleut|因為在下雨|連接詞與副詞片語
+en raison de|由於|連接詞與副詞片語
+à force de|由於不斷地|連接詞與副詞片語
+faute de|由於缺乏|連接詞與副詞片語
+faute de temps|因為沒時間|連接詞與副詞片語
+faute de mieux|退而求其次|連接詞與副詞片語
+étant donné que|鑑於|連接詞與副詞片語
+vu que|鑑於（口語較多）|連接詞與副詞片語
+sous prétexte de|以……為藉口|連接詞與副詞片語
+c'est pourquoi|所以|連接詞與副詞片語
+c'est pour ça que|這就是為什麼|連接詞與副詞片語
+par conséquent|因此|連接詞與副詞片語
+du coup|所以（口語）|連接詞與副詞片語
+de sorte que|以至於；以便|連接詞與副詞片語
+si bien que|以至於|連接詞與副詞片語
+au point de|到了……的地步|連接詞與副詞片語
+pour que|為了（接虛擬式）|連接詞與副詞片語
+de peur de|唯恐|連接詞與副詞片語
+de crainte que|唯恐（接虛擬式）|連接詞與副詞片語
+de manière à|以便|連接詞與副詞片語
+à condition de|只要|連接詞與副詞片語
+à condition que|條件是（接虛擬式）|連接詞與副詞片語
+à moins que|除非（接虛擬式）|連接詞與副詞片語
+à moins de|除非|連接詞與副詞片語
+pourvu que|只要；但願（接虛擬式）|連接詞與副詞片語
+au cas où|萬一|連接詞與副詞片語
+en cas de|在……情況下|連接詞與副詞片語
+en cas d'urgence|緊急情況時|連接詞與副詞片語
+en cas de besoin|需要時|連接詞與副詞片語
+en cas d'incendie|發生火災時|連接詞與副詞片語
+sans quoi|否則|連接詞與副詞片語
+tant que|只要；在……期間|連接詞與副詞片語
+dès que|一……就|連接詞與副詞片語
+aussitôt que|一……就|連接詞與副詞片語
+depuis que|自從|連接詞與副詞片語
+avant que|在……之前（接虛擬式）|連接詞與副詞片語
+après que|在……之後|連接詞與副詞片語
+jusqu'à ce que|直到（接虛擬式）|連接詞與副詞片語
+chaque fois que|每當|連接詞與副詞片語
+au moment où|就在……的時候|連接詞與副詞片語
+à mesure que|隨著|連接詞與副詞片語
+tel que|像是|連接詞與副詞片語
+entre autres|其中包括|連接詞與副詞片語
+en particulier|特別是|連接詞與副詞片語
+y compris|包括|連接詞與副詞片語
+à part|除了|連接詞與副詞片語
+à part ça|除此之外|連接詞與副詞片語
+sauf erreur de ma part|如果我沒弄錯|連接詞與副詞片語
+à l'exception de|除……之外|連接詞與副詞片語
+en plus|此外|連接詞與副詞片語
+en plus de|除了……還有|連接詞與副詞片語
+de plus|此外；再多、額外|連接詞與副詞片語
+en outre|此外|連接詞與副詞片語
+par ailleurs|此外|連接詞與副詞片語
+qui plus est|而且|連接詞與副詞片語
+non seulement... mais aussi|不僅……而且|連接詞與副詞片語
+ni l'un ni l'autre|兩者都不|連接詞與副詞片語
+soit... soit|不是……就是|連接詞與副詞片語
+ou bien|或者|連接詞與副詞片語
+à la place de|代替|連接詞與副詞片語
+plutôt que|而不是|連接詞與副詞片語
+selon les cas|視情況而定|連接詞與副詞片語
+au sujet de|關於|連接詞與副詞片語
+à propos de|關於|連接詞與副詞片語
+à propos|對了；順帶一提|連接詞與副詞片語
+au fait|對了|連接詞與副詞片語
+en fait|其實|連接詞與副詞片語
+en réalité|實際上|連接詞與副詞片語
+en vérité|說真的|連接詞與副詞片語
+en principe|原則上|連接詞與副詞片語
+en pratique|實務上|連接詞與副詞片語
+en théorie|理論上|連接詞與副詞片語
+à vrai dire|說實話|連接詞與副詞片語
+pour être honnête|老實說|連接詞與副詞片語
+pour tout dire|坦白說|連接詞與副詞片語
+soit dit en passant|順帶一提|連接詞與副詞片語
+entre nous|只有我們倆知道|連接詞與副詞片語
+entre parenthèses|順帶一提；在括號內|連接詞與副詞片語
+à première vue|乍看之下|連接詞與副詞片語
+à ma grande surprise|令我大為驚訝的是|連接詞與副詞片語
+à mon grand regret|我深感遺憾的是|連接詞與副詞片語
+heureusement que|幸好|連接詞與副詞片語
+par chance|幸運地|連接詞與副詞片語
+par hasard|碰巧|連接詞與副詞片語
+par malheur|不幸地|連接詞與副詞片語
+par erreur|弄錯了|連接詞與副詞片語
+par accident|意外地|連接詞與副詞片語
+par habitude|出於習慣|連接詞與副詞片語
+par curiosité|出於好奇|連接詞與副詞片語
+par amour|出於愛|連接詞與副詞片語
+par cœur|背熟|連接詞與副詞片語
+par terre|在地上|連接詞與副詞片語
+par écrit|以書面|連接詞與副詞片語
+par téléphone|透過電話|連接詞與副詞片語
+par moments|有時候|連接詞與副詞片語
+par endroits|某些地方|連接詞與副詞片語
+à fond|徹底地；全力|方式與程度
+à haute voix|大聲地|方式與程度
+à voix basse|低聲地|方式與程度
+à la main|手工；用手|方式與程度
+à la française|法式的|方式與程度
+à la carte|單點|方式與程度
+à la rigueur|必要時；勉強|方式與程度
+à l'envers|反過來；顛倒|方式與程度
+à l'endroit|正面朝外|方式與程度
+à l'improviste|突然；未事先通知|方式與程度
+à l'unanimité|一致地|方式與程度
+à l'abri de|免於|方式與程度
+à l'aide de|借助|方式與程度
+à l'aide !|救命！|方式與程度
+à l'origine|起初|方式與程度
+à l'oral|口試；口語上|方式與程度
+à l'écrit|筆試；書面上|方式與程度
+à peine|幾乎不；才剛|方式與程度
+à peu près|大約|方式與程度
+à plein temps|全職|方式與程度
+à plusieurs|好幾個人一起|方式與程度
+à merveille|好極了|方式與程度
+à contrecœur|不情願地|方式與程度
+à juste titre|有道理地|方式與程度
+à tort|錯誤地|方式與程度
+à tort et à travers|胡亂地|方式與程度
+à bras ouverts|張開雙臂；熱情地|方式與程度
+à bout de souffle|上氣不接下氣|方式與程度
+à deux|兩個人一起|方式與程度
+à chacun ses goûts|人各有所好|方式與程度
+à toute vitesse|全速|方式與程度
+à toute allure|飛快地|方式與程度
+à tour de rôle|輪流|方式與程度
+à tous points de vue|從各方面來看|方式與程度
+à titre d'exemple|舉例來說|方式與程度
+à volonté|隨意；吃到飽|方式與程度
+au hasard|隨機|方式與程度
+au maximum|最多|方式與程度
+au minimum|最少|方式與程度
+au total|總共|方式與程度
+au secours !|救命！|方式與程度
+au pire|最壞的情況下|方式與程度
+au mieux|最好的情況下|方式與程度
+au fond|其實；在深處|方式與程度
+au nom de|以……之名|方式與程度
+au profit de|為了……的利益|方式與程度
+au détriment de|損害……|方式與程度
+au prix de|以……為代價|方式與程度
+au choix|任選|方式與程度
+au juste|確切地|方式與程度
+aux alentours de|大約；在……附近|方式與程度
+aux frais de|由……付費|方式與程度
+avec soin|細心地|方式與程度
+avec impatience|迫不及待地|方式與程度
+avec succès|成功地|方式與程度
+bien entendu|當然|方式與程度
+bon gré mal gré|不管願不願意|方式與程度
+d'ailleurs|此外；而且|方式與程度
+d'un coup|一下子|方式與程度
+d'un seul coup|一口氣|方式與程度
+d'un commun accord|一致同意|方式與程度
+d'une façon générale|一般來說|方式與程度
+d'une manière ou d'une autre|不管用什麼方式|方式與程度
+d'emblée|一開始就|方式與程度
+dans l'ensemble|整體而言|方式與程度
+dans la mesure du possible|盡可能|方式與程度
+dans une certaine mesure|某種程度上|方式與程度
+dans ce cas|這樣的話|方式與程度
+dans ces conditions|在這些條件下|方式與程度
+dans le but de|為了|方式與程度
+dans le cadre de|在……範圍內|方式與程度
+dans le doute|有疑慮時|方式與程度
+de bon cœur|樂意地|方式與程度
+de bonne foi|真誠地|方式與程度
+de mauvaise foi|不誠實；惡意|方式與程度
+de bouche à oreille|口耳相傳|方式與程度
+de fil en aiguille|一件接一件地|方式與程度
+de long en large|來來回回|方式與程度
+de fond en comble|徹底地|方式與程度
+de justesse|勉強；差一點|方式與程度
+de mieux en mieux|越來越好|方式與程度
+de mal en pis|每況愈下|方式與程度
+de pire en pire|越來越糟|方式與程度
+de plus en plus|越來越|方式與程度
+de moins en moins|越來越少|方式與程度
+de rigueur|必須的|方式與程度
+de suite|連續地|方式與程度
+de première main|第一手的|方式與程度
+de seconde main|二手的|方式與程度
+de toutes ses forces|用盡全力|方式與程度
+de vive voix|當面口頭地|方式與程度
+de vue|用眼睛；面熟|方式與程度
+du mieux possible|盡可能做好|方式與程度
+en vrac|散裝；雜亂地|方式與程度
+en vain|徒勞|方式與程度
+en vogue|流行|方式與程度
+en vitesse|趕快|方式與程度
+en vie|活著|方式與程度
+en voie de|正在……的過程中|方式與程度
+en vue de|為了|方式與程度
+en tête à tête|兩人單獨地|方式與程度
+en tant que|身為|方式與程度
+en tout|總共|方式與程度
+en tout et pour tout|總共只有|方式與程度
+en trop|多餘|方式與程度
+en douce|偷偷地|方式與程度
+en secret|祕密地|方式與程度
+en silence|安靜地|方式與程度
+en public|公開地|方式與程度
+en privé|私底下|方式與程度
+en direct|現場直播|方式與程度
+en personne|親自|方式與程度
+en même temps que|與……同時|方式與程度
+en moyenne|平均|方式與程度
+en entier|完整地|方式與程度
+en partie|部分地|方式與程度
+en grande partie|大部分|方式與程度
+en détail|詳細地|方式與程度
+en désespoir de cause|無計可施之下|方式與程度
+en dépit de|儘管|方式與程度
+en fonction de|根據|方式與程度
+en faveur de|支持；有利於|方式與程度
+en échange de|作為……的交換|方式與程度
+en équipe|團隊地|方式與程度
+en file indienne|排成一列|方式與程度
+en bonne compagnie|有好的同伴|方式與程度
+en bon état|狀況良好|方式與程度
+en mauvais état|狀況不佳|方式與程度
+en ce qui concerne|關於|方式與程度
+en guise de|充當|方式與程度
+en hausse|上升中|方式與程度
+en baisse|下降中|方式與程度
+en liberté|自由的|方式與程度
+en provenance de|來自|方式與程度
+en quelque sorte|可以說是|方式與程度
+en un sens|就某種意義來說|方式與程度
+hors service|故障停用|方式與程度
+hors sujet|離題|方式與程度
+hors taxe|免稅；未稅|方式與程度
+hors de portée|搆不到；無法企及|方式與程度
+hors d'haleine|上氣不接下氣|方式與程度
+peu à peu|漸漸|方式與程度
+petit à petit|一點一點地|方式與程度
+pas à pas|一步一步|方式與程度
+mot à mot|逐字|方式與程度
+goutte à goutte|一滴一滴地|方式與程度
+un par un|一個一個地|方式與程度
+deux par deux|兩個兩個地|方式與程度
+plus ou moins|或多或少|方式與程度
+ni plus ni moins|不多不少|方式與程度
+plus ou moins bien|還算好|方式與程度
+tant bien que mal|勉勉強強|方式與程度
+tout au plus|頂多|方式與程度
+tout à fait normal|完全正常|方式與程度
+tout juste|剛剛好；勉強|方式與程度
+tout seul|獨自|方式與程度
+tout court|單純地；就是|方式與程度
+pour de bon|真的；永久地|方式與程度
+pour de vrai|真的（口語）|方式與程度
+pour rien|白費；毫無理由|方式與程度
+pour rire|開玩笑的|方式與程度
+pour ainsi dire|可以說|方式與程度
+sans façon|不客氣地；不用了，謝謝|方式與程度
+sans faute|一定；無誤|方式與程度
+sans exception|無一例外|方式與程度
+sans importance|不重要|方式與程度
+sans issue|死路；無出口|方式與程度
+sans le faire exprès|不是故意地|方式與程度
+sans le savoir|不知不覺地|方式與程度
+sans pitié|無情|方式與程度
+sans scrupules|肆無忌憚|方式與程度
+sans tarder|立刻；不拖延|方式與程度
+sans plus|僅此而已|方式與程度
+sans rien dire|一言不發|方式與程度
+sous peu|不久|方式與程度
+sous la pluie|在雨中|方式與程度
+sous la main|在手邊|方式與程度
+sous les yeux|在眼前|方式與程度
+sur mesure|量身訂做|方式與程度
+sur commande|訂製|方式與程度
+sur rendez-vous|預約制|方式與程度
+sur la pointe des pieds|踮著腳尖|方式與程度
+beaucoup de monde|很多人|數量與比較
+un peu de temps|一點時間|數量與比較
+trop de bruit|太多噪音|數量與比較
+autant de|同樣多的|數量與比較
+autant que possible|盡可能|數量與比較
+le plus possible|盡量多|數量與比較
+le moins possible|盡量少|數量與比較
+la plupart des gens|大多數人|數量與比較
+la moitié de la classe|半個班|數量與比較
+un quart d'heure|一刻鐘|數量與比較
+une demi-heure|半小時|數量與比較
+une heure et demie|一個半小時|數量與比較
+une dizaine de personnes|大約十個人|數量與比較
+un tas de choses|一大堆東西|數量與比較
+un grand nombre de|大量的|數量與比較
+bon nombre de|許多|數量與比較
+une foule de|一大群；許多|數量與比較
+quelques-uns d'entre eux|他們其中幾個|數量與比較
+certains d'entre nous|我們當中有些人|數量與比較
+chacun d'entre nous|我們每一個人|數量與比較
+l'un des deux|兩個其中之一|數量與比較
+tous les deux|兩個都|數量與比較
+tout le reste|其餘的一切|數量與比較
+tous les autres|其他所有人|數量與比較
+plus grand que|比……大|數量與比較
+aussi grand que|和……一樣大|數量與比較
+meilleur que|比……好|數量與比較
+le plus beau du monde|世界上最美的|數量與比較
+le meilleur de tous|全部之中最好的|數量與比較
+bien meilleur|好得多|數量與比較
+beaucoup mieux|好多了|數量與比較
+encore mieux|更好|數量與比較
+c'est pareil|都一樣|數量與比較
+la même chose|同樣的東西|數量與比較
+pas la même chose|不一樣|數量與比較
+au même niveau|在相同程度|數量與比較
+plus on est de fous, plus on rit|人越多越熱鬧|數量與比較
+plus j'y pense, moins je comprends|我越想越不明白|數量與比較
+plus de la moitié|超過一半|數量與比較
+cent pour cent|百分之百|數量與比較
+le double de|……的兩倍|數量與比較
+quelque chose de bon|好吃的東西|事物與抽象名詞
+quelque chose d'intéressant|有趣的事|事物與抽象名詞
+quelque chose d'autre|別的東西|事物與抽象名詞
+quelqu'un d'autre|別人|事物與抽象名詞
+rien d'important|沒什麼重要的|事物與抽象名詞
+rien d'autre|沒別的了|事物與抽象名詞
+rien du tout|什麼都沒有|事物與抽象名詞
+personne d'autre|沒有別人|事物與抽象名詞
+presque rien|幾乎沒有|事物與抽象名詞
+n'importe qui|任何人|事物與抽象名詞
+n'importe quand|任何時候|事物與抽象名詞
+n'importe comment|隨便；亂來|事物與抽象名詞
+n'importe lequel|任何一個|事物與抽象名詞
+un point de vue|觀點|事物與抽象名詞
+un point faible|弱點|事物與抽象名詞
+un point fort|強項|事物與抽象名詞
+un coup d'œil|一瞥|事物與抽象名詞
+jeter un coup d'œil|看一眼|事物與抽象名詞
+un coup de chance|走運|事物與抽象名詞
+un coup de tête|一時衝動|事物與抽象名詞
+sur un coup de tête|一時衝動之下|事物與抽象名詞
+un coup de théâtre|戲劇性轉折|事物與抽象名詞
+un coup bas|卑鄙手段|事物與抽象名詞
+un coup de cœur|特別鍾愛之物|事物與抽象名詞
+un coup dur|沉重打擊|事物與抽象名詞
+un coup monté|設好的局|事物與抽象名詞
+un cercle vicieux|惡性循環|事物與抽象名詞
+un bouc émissaire|代罪羔羊|事物與抽象名詞
+un cadeau empoisonné|看似好處實為麻煩|事物與抽象名詞
+un tour de magie|魔術|事物與抽象名詞
+un tour de force|壯舉|事物與抽象名詞
+un état d'esprit|心態|事物與抽象名詞
+un état des lieux|房屋點交清單；現況報告|事物與抽象名詞
+un mode d'emploi|使用說明書|事物與抽象名詞
+un mode de vie|生活方式|事物與抽象名詞
+un mot d'excuse|請假條；道歉信|事物與抽象名詞
+un jeu de mots|雙關語；文字遊戲|事物與抽象名詞
+un gros mot|髒話|事物與抽象名詞
+un mot doux|情話|事物與抽象名詞
+les gros titres|頭條|事物與抽象名詞
+un rêve d'enfant|兒時夢想|事物與抽象名詞
+un secret de Polichinelle|公開的祕密|事物與抽象名詞
+une idée fixe|執念|事物與抽象名詞
+une idée reçue|刻板印象；成見|事物與抽象名詞
+une bonne nouvelle|好消息|事物與抽象名詞
+une question de temps|時間問題|事物與抽象名詞
+une question de vie ou de mort|攸關生死的問題|事物與抽象名詞
+le bureau des objets trouvés|失物招領處|事物與抽象名詞
+une prise de conscience|覺醒；意識到|事物與抽象名詞
+une issue de secours|逃生出口|事物與抽象名詞
+la liberté d'expression|言論自由|事物與抽象名詞
+les droits de l'homme|人權|事物與抽象名詞
+l'égalité des chances|機會平等|事物與抽象名詞
+Liberté, Égalité, Fraternité|自由、平等、博愛|事物與抽象名詞
+la joie de vivre|生活的喜悅|事物與抽象名詞
+la raison d'être|存在的理由|事物與抽象名詞
+la force de l'habitude|習慣的力量|事物與抽象名詞
+la loi du plus fort|弱肉強食|事物與抽象名詞
+la langue de bois|官腔|事物與抽象名詞
+la face cachée de|……不為人知的一面|事物與抽象名詞
+la goutte d'eau qui fait déborder le vase|壓垮駱駝的最後一根稻草|事物與抽象名詞
+la cerise sur le gâteau|錦上添花|事物與抽象名詞
+la partie visible de l'iceberg|冰山一角|事物與抽象名詞
+le pour et le contre|利弊|事物與抽象名詞
+le juste milieu|中庸之道|事物與抽象名詞
+le bon sens|常識|事物與抽象名詞
+le sens unique|單行道|事物與抽象名詞
+le sens de la vie|生命的意義|事物與抽象名詞
+le savoir-faire artisanal|工藝技術|事物與抽象名詞
+le bouche-à-oreille|口碑|事物與抽象名詞
+le revers de la médaille|事情的另一面|事物與抽象名詞
+le jour J|重要的大日子|事物與抽象名詞
+les hauts et les bas|起起伏伏|事物與抽象名詞
+les faits divers|社會新聞|事物與抽象名詞
+la vie quotidienne|日常生活|事物與抽象名詞
+la vie en rose|玫瑰色的人生|事物與抽象名詞
+le premier venu|隨便哪個人|事物與抽象名詞
+le grand public|一般大眾|事物與抽象名詞
+l'opinion publique|輿論|事物與抽象名詞
+l'ouverture d'esprit|開放的心態|事物與抽象名詞
+l'égalité entre les hommes et les femmes|男女平等|事物與抽象名詞
+Au voleur !|有小偷！|緊急狀況
+Au feu !|失火了！|緊急狀況
+À moi !|救我！|緊急狀況
+Attention à la marche|小心階梯|緊急狀況
+Attention au chien|小心有狗|緊急狀況
+Aidez-moi !|幫幫我！|緊急狀況
+C'est urgent|很緊急|緊急狀況
+Appelez la police !|叫警察！|緊急狀況
+Appelez les pompiers !|叫消防隊！|緊急狀況
+J'ai besoin d'aide|我需要幫助|緊急狀況
+On m'a volé mon portefeuille|我的皮夾被偷了|緊急狀況
+On m'a volé mon sac|我的包包被偷了|緊急狀況
+J'ai perdu mon passeport|我的護照不見了|緊急狀況
+J'ai perdu mon portable|我的手機不見了|緊急狀況
+J'ai laissé mon sac dans le train|我把包包忘在火車上|緊急狀況
+Il y a eu un accident|發生車禍了|緊急狀況
+Il y a un blessé|有人受傷|緊急狀況
+Je suis blessé|我受傷了（男性）|緊急狀況
+Où est le commissariat ?|警察局在哪裡？|緊急狀況
+Où est l'hôpital le plus proche ?|最近的醫院在哪裡？|緊急狀況
+Je voudrais porter plainte|我要報案|緊急狀況
+Laissez-moi tranquille !|別煩我！|緊急狀況
+Lâchez-moi !|放開我！|緊急狀況
+Ne me touchez pas !|別碰我！|緊急狀況
+Arrêtez-vous !|站住！停下！|緊急狀況
+Restez calme|請保持冷靜|緊急狀況
+Ne bougez pas|別動|緊急狀況
+Il s'est évanoui|他昏倒了|緊急狀況
+contacter l'ambassade|聯絡大使館|緊急狀況
+appeler les urgences|打急救電話|緊急狀況
+tirer la sonnette d'alarme|敲響警鐘|緊急狀況
+défense d'entrer|禁止進入|標示與告示
+défense de fumer|禁止吸菸|標示與告示
+interdit au public|閒人勿進|標示與告示
+entrée libre|自由入場|標示與告示
+entrée interdite|禁止入內|標示與告示
+stationnement interdit|禁止停車|標示與告示
+baignade interdite|禁止游泳|標示與告示
+chien méchant|內有惡犬|標示與告示
+peinture fraîche|油漆未乾|標示與告示
+voie sans issue|此路不通|標示與告示
+sens interdit|禁止通行（單行道）|標示與告示
+travaux en cours|施工中|標示與告示
+heures d'ouverture|營業時間|標示與告示
+à consommer avant le|有效期限至|標示與告示
+Poussez|推|標示與告示
+Tirez|拉|標示與告示
+hors d'usage|無法使用|標示與告示
+réservé au personnel|員工專用|標示與告示
+ne pas toucher|請勿觸摸|標示與告示
+ne pas déranger|請勿打擾|標示與告示
+Merci de ne pas fumer|請勿吸菸|標示與告示
+Merci de votre compréhension|感謝您的諒解|標示與告示
+Veuillez fermer la porte|請關門|標示與告示
+Prière de ne pas stationner|請勿停車|標示與告示
+Composez le code|請輸入密碼|標示與告示
+Servez-vous|請自行取用|標示與告示
+à usage unique|一次性使用|標示與告示
+Petit à petit, l'oiseau fait son nid|積少成多|諺語
+C'est en forgeant qu'on devient forgeron|熟能生巧|諺語
+Qui ne tente rien n'a rien|不入虎穴，焉得虎子|諺語
+Vouloir, c'est pouvoir|有志者事竟成|諺語
+Après la pluie, le beau temps|雨過天晴|諺語
+Rira bien qui rira le dernier|笑到最後的人才是贏家|諺語
+Tout est bien qui finit bien|結局好，一切都好|諺語
+Qui se ressemble s'assemble|物以類聚|諺語
+Loin des yeux, loin du cœur|離久情疏|諺語
+L'habit ne fait pas le moine|人不可貌相|諺語
+Les apparences sont trompeuses|外表會騙人|諺語
+L'argent ne fait pas le bonheur|金錢買不到幸福|諺語
+Tout ce qui brille n'est pas or|會發光的不一定是金子|諺語
+Il n'y a pas de fumée sans feu|無風不起浪|諺語
+Quand on parle du loup, on en voit la queue|說曹操，曹操到|諺語
+Mieux vaut prévenir que guérir|預防勝於治療|諺語
+Deux avis valent mieux qu'un|三個臭皮匠勝過一個諸葛亮|諺語
+L'union fait la force|團結力量大|諺語
+Chacun pour soi|人人為己|諺語
+Un pour tous, tous pour un|我為人人，人人為我|諺語
+Chose promise, chose due|說到做到|諺語
+La nuit porte conseil|睡一覺再決定|諺語
+L'avenir appartient à ceux qui se lèvent tôt|早起的鳥兒有蟲吃|諺語
+Rome ne s'est pas faite en un jour|羅馬不是一天造成的|諺語
+Tous les chemins mènent à Rome|條條大路通羅馬|諺語
+Il ne faut pas vendre la peau de l'ours avant de l'avoir tué|別高興得太早|諺語
+Il ne faut pas se fier aux apparences|不可以貌取人|諺語
+Chat échaudé craint l'eau froide|一朝被蛇咬，十年怕草繩|諺語
+Quand le chat n'est pas là, les souris dansent|山中無老虎，猴子稱大王|諺語
+La nuit, tous les chats sont gris|黑夜裡什麼都看不清|諺語
+Les chiens ne font pas des chats|有其父必有其子|諺語
+Tel père, tel fils|有其父必有其子|諺語
+Les murs ont des oreilles|隔牆有耳|諺語
+Le silence est d'or|沉默是金|諺語
+Qui ne dit mot consent|沉默就是默認|諺語
+Trop de cuisiniers gâtent la sauce|人多手雜反壞事|諺語
+Qui vole un œuf vole un bœuf|小時偷針，大時偷牛|諺語
+Bien mal acquis ne profite jamais|不義之財難享用|諺語
+Les bons comptes font les bons amis|親兄弟明算帳|諺語
+C'est dans le besoin qu'on reconnaît ses amis|患難見真情|諺語
+Aide-toi, le ciel t'aidera|天助自助者|諺語
+À cœur vaillant rien d'impossible|世上無難事，只怕有心人|諺語
+À chaque jour suffit sa peine|一天的煩惱一天擔就夠了|諺語
+À quelque chose malheur est bon|塞翁失馬，焉知非福|諺語
+Un malheur ne vient jamais seul|禍不單行|諺語
+Pas de nouvelles, bonnes nouvelles|沒消息就是好消息|諺語
+Il n'est jamais trop tard pour bien faire|做對的事永遠不嫌晚|諺語
+L'erreur est humaine|人非聖賢，孰能無過|諺語
+La curiosité est un vilain défaut|好奇心是壞毛病|諺語
+Le temps guérit toutes les blessures|時間會治癒一切傷痛|諺語
+L'amour est aveugle|愛情是盲目的|諺語
+Qui aime bien châtie bien|愛之深，責之切|諺語
+Œil pour œil, dent pour dent|以眼還眼，以牙還牙|諺語
+On récolte ce que l'on sème|種瓜得瓜，種豆得豆|諺語
+On ne fait pas d'omelette sans casser des œufs|有得必有失|諺語
+On ne peut pas avoir le beurre et l'argent du beurre|魚與熊掌不可兼得|諺語
+L'exception confirme la règle|例外證明了規則的存在|諺語
+Il faut battre le fer pendant qu'il est chaud|打鐵趁熱|諺語
+Il faut tourner sept fois sa langue dans sa bouche avant de parler|三思而後言|諺語
+Il n'y a pas de sot métier|職業無貴賤|諺語
+Au royaume des aveugles, les borgnes sont rois|蜀中無大將，廖化作先鋒|諺語
+Des goûts et des couleurs, on ne discute pas|青菜蘿蔔，各有所好|諺語
+La fin justifie les moyens|為達目的不擇手段|諺語
+Les paroles s'envolent, les écrits restent|口說無憑，立字為據|諺語
+Impossible n'est pas français|法國人的字典裡沒有「不可能」|諺語
+Pierre qui roule n'amasse pas mousse|滾石不生苔|諺語
+Qui va lentement va sûrement|慢慢走，走得穩|諺語
+Rien ne sert de courir, il faut partir à point|光跑得快沒用，要及時出發|諺語
+L'occasion fait le larron|機會造就小偷|諺語
+Une hirondelle ne fait pas le printemps|一燕不成春|諺語
+La vérité sort de la bouche des enfants|童言無欺|諺語
+appeler un chat un chat|直言不諱|慣用語
+arriver comme un cheveu sur la soupe|來得不是時候、突兀|慣用語
+arriver à point nommé|來得正是時候|慣用語
+avaler des couleuvres|忍氣吞聲；輕信謊言|慣用語
+battre la campagne|胡思亂想|慣用語
+brûler les étapes|操之過急|慣用語
+brûler la chandelle par les deux bouts|過度消耗精力或錢財|慣用語
+Ce n'est pas la mer à boire|這沒有那麼難|慣用語
+Ce n'est pas du gâteau|這可不容易|慣用語
+Ce n'est pas de la tarte|這可不簡單（口語）|慣用語
+Ce n'est pas ma tasse de thé|這不是我的菜|慣用語
+Ce n'est pas tombé dans l'oreille d'un sourd|這話有人聽進去了|慣用語
+C'est du gâteau|小菜一碟|慣用語
+C'est la fin des haricots|全完了|慣用語
+C'est le monde à l'envers|真是天下大亂|慣用語
+C'est l'hôpital qui se moque de la charité|五十步笑百步|慣用語
+C'est dans la poche|十拿九穩|慣用語
+C'est bonnet blanc et blanc bonnet|半斤八兩|慣用語
+C'est tiré par les cheveux|牽強附會|慣用語
+C'est une autre paire de manches|那是另一回事|慣用語
+Ça ne casse pas trois pattes à un canard|沒什麼了不起|慣用語
+Ça tombe sous le sens|這是顯而易見的|慣用語
+Ça saute aux yeux|一目了然|慣用語
+Ça me fait une belle jambe|這對我一點用也沒有|慣用語
+Ça ne mange pas de pain|試試也無妨|慣用語
+changer de disque|換個話題；別老調重彈|慣用語
+chercher une aiguille dans une botte de foin|大海撈針|慣用語
+connaître la musique|對這套很熟|慣用語
+couler de source|理所當然|慣用語
+couper l'herbe sous le pied de quelqu'un|先發制人，搶人先機|慣用語
+croquer la vie à pleines dents|盡情享受人生|慣用語
+décrocher la lune|做到不可能的事|慣用語
+décrocher le gros lot|中大獎|慣用語
+dévorer un livre|一口氣把書讀完|慣用語
+dormir debout|睏得站著都能睡著|慣用語
+une histoire à dormir debout|荒誕不經的故事|慣用語
+en faire tout un plat|小題大作|慣用語
+en voir de toutes les couleurs|歷經各種磨難|慣用語
+enfoncer le clou|再三強調|慣用語
+entrer dans le vif du sujet|切入正題|慣用語
+être comme chien et chat|水火不容|慣用語
+être comme un poisson dans l'eau|如魚得水|慣用語
+être dans la même galère|同病相憐|慣用語
+être dans le même bateau|同舟共濟|慣用語
+être entre deux chaises|左右為難|慣用語
+être au four et au moulin|分身乏術|慣用語
+être la cinquième roue du carrosse|可有可無的人|慣用語
+être long à la détente|反應慢|慣用語
+être né avec une cuillère en argent dans la bouche|含著金湯匙出生|慣用語
+être sur des charbons ardents|如坐針氈|慣用語
+faire d'une mouche un éléphant|誇大其詞|慣用語
+faire la pluie et le beau temps|呼風喚雨|慣用語
+faire marcher quelqu'un|戲弄某人|慣用語
+faire mouche|正中目標|慣用語
+faire peau neuve|煥然一新|慣用語
+faire table rase|徹底重新開始|慣用語
+faire un tabac|大受歡迎|慣用語
+faire une croix sur|放棄、死心|慣用語
+faire une montagne d'un rien|小題大作|慣用語
+faire des pieds et des mains|想盡辦法|慣用語
+faire contre mauvaise fortune bon cœur|逆境中保持樂觀|慣用語
+faire la fine bouche|挑三揀四|慣用語
+fermer boutique|關門大吉|慣用語
+filer à l'anglaise|不告而別|慣用語
+filer un mauvais coton|狀況不妙|慣用語
+gagner les doigts dans le nez|輕鬆獲勝（口語）|慣用語
+jeter de l'huile sur le feu|火上加油|慣用語
+jeter l'éponge|放棄認輸|慣用語
+jeter un froid|讓場面冷掉|慣用語
+jouer cartes sur table|開誠布公|慣用語
+jouer la comédie|演戲；裝模作樣|慣用語
+jouer sur les mots|玩文字遊戲|慣用語
+lire entre les lignes|讀出言外之意|慣用語
+manger son pain blanc le premier|先甘後苦|慣用語
+marcher sur des œufs|如履薄冰|慣用語
+marcher sur les pieds de quelqu'un|踩到某人的腳；侵犯某人的地盤|慣用語
+mettre sa main au feu|敢打包票|慣用語
+mettre des bâtons dans les roues|從中作梗|慣用語
+montrer patte blanche|證明身分才能進入|慣用語
+ménager la chèvre et le chou|兩面討好|慣用語
+monter sur ses grands chevaux|大發雷霆、盛氣凌人|慣用語
+ne pas avoir froid aux yeux|膽子大|慣用語
+ne pas avoir la langue dans sa poche|伶牙俐齒|慣用語
+ne pas mâcher ses mots|直言不諱|慣用語
+ne pas y aller par quatre chemins|開門見山|慣用語
+ne pas être né de la dernière pluie|不是三歲小孩；沒那麼好騙|慣用語
+ne pas savoir sur quel pied danser|不知所措|慣用語
+ne pas lever le petit doigt|袖手旁觀|慣用語
+ne tenir qu'à un fil|千鈞一髮|慣用語
+noyer le poisson|故意模糊焦點|慣用語
+pleurer comme une madeleine|哭得像個淚人兒|慣用語
+poser les bases|奠定基礎|慣用語
+pousser comme des champignons|如雨後春筍|慣用語
+pousser mémé dans les orties|太過分（口語）|慣用語
+quand les poules auront des dents|太陽打西邊出來|慣用語
+ramener sa fraise|愛插嘴、愛出風頭（口語）|慣用語
+recharger ses batteries|充電；恢復精力|慣用語
+réinventer la roue|多此一舉|慣用語
+rester bouche bée|目瞪口呆|慣用語
+rester les bras croisés|袖手旁觀|慣用語
+rester sur sa faim|意猶未盡；未獲滿足|慣用語
+retomber sur ses pieds|化險為夷|慣用語
+retourner sa veste|見風轉舵|慣用語
+revenir bredouille|空手而歸|慣用語
+rire jaune|苦笑|慣用語
+rire aux éclats|哈哈大笑|慣用語
+rouler quelqu'un dans la farine|矇騙某人|慣用語
+s'arracher les cheveux|急得抓狂|慣用語
+s'emmêler les pinceaux|搞糊塗了|慣用語
+s'en laver les mains|撇清責任|慣用語
+se jeter dans la gueule du loup|自投羅網|慣用語
+se mettre le doigt dans l'œil|大錯特錯（口語）|慣用語
+se mordre les doigts|後悔莫及|慣用語
+se regarder en chiens de faïence|怒目相視|慣用語
+se serrer la ceinture|勒緊褲帶|慣用語
+se serrer les coudes|互相扶持|慣用語
+se tourner les pouces|無所事事|慣用語
+se tenir à carreau|安分守己|慣用語
+se vendre comme des petits pains|熱賣|慣用語
+sortir de ses gonds|暴跳如雷|慣用語
+tendre la main à|伸出援手|慣用語
+tendre l'oreille|豎起耳朵聽|慣用語
+tendre une perche à|給……台階下；給機會|慣用語
+tenir la chandelle|當電燈泡|慣用語
+toucher du bois|摸木頭（祈求好運）|慣用語
+Je touche du bois|但願好運持續|慣用語
+tourner au vinaigre|事情變糟|慣用語
+tuer dans l'œuf|扼殺於萌芽之時|慣用語
+tuer le temps|打發時間|慣用語
+tirer des plans sur la comète|異想天開|慣用語
+vendre la mèche|洩漏祕密|慣用語
+verser des larmes de crocodile|貓哭耗子假慈悲|慣用語
+vider son sac|把心裡的話全說出來|慣用語
+voir la vie en rose|樂觀看待人生|慣用語
+voir rouge|勃然大怒|慣用語
+voir trente-six chandelles|眼冒金星|慣用語
+voler de ses propres ailes|獨立自主|慣用語
+y mettre du sien|盡一份心力|慣用語
+bête comme ses pieds|笨得要命|慣用語
+blanc comme neige|潔白如雪；清白無辜|慣用語
+bon comme le pain|心地非常善良|慣用語
+clair comme de l'eau de roche|再清楚不過|慣用語
+connu comme le loup blanc|無人不曉|慣用語
+léger comme une plume|輕如羽毛|慣用語
+libre comme l'air|自由自在|慣用語
+malade comme un chien|病得很重|慣用語
+maigre comme un clou|骨瘦如柴|慣用語
+pauvre comme Job|一貧如洗|慣用語
+riche comme Crésus|富可敵國|慣用語
+sage comme une image|非常乖巧|慣用語
+vieux comme le monde|自古就有|慣用語
+réglé comme du papier à musique|井然有序、分毫不差|慣用語
+un vent à décorner les bœufs|狂風大作|慣用語
+une tempête dans un verre d'eau|小題大作；茶壺裡的風暴|慣用語
+un coup d'épée dans l'eau|白費力氣|慣用語
+un travail de fourmi|瑣碎而需耐心的工作|慣用語
+un dialogue de sourds|雞同鴨講|慣用語
+un froid de loup|刺骨嚴寒|慣用語
+une goutte d'eau dans l'océan|滄海一粟|慣用語
+à la queue leu leu|一個接一個排成一列|慣用語
+à vol d'oiseau|直線距離|慣用語
+au petit bonheur la chance|碰運氣|慣用語
+avoir carte blanche|獲得全權處理|慣用語
+entre chien et loup|黃昏時分|慣用語
+entre quatre yeux|私下兩人面談|慣用語
+en chair et en os|本人；活生生的|慣用語
+en un tour de main|一轉眼就完成|慣用語
+sur les chapeaux de roues|飛快地開始|慣用語
