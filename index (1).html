@@ -12,8 +12,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Chiron+GoRound+TC:wght@400;500;700;800&display=swap">
 <style>
 /* 介面：系統字、分組清單、半透明分頁列。一個畫面只有一顆主要按鈕；陰陽性只用冠詞的顏色表示 */
-:root{--pri:#0a84ff;--go:#0071e3;--on:#fff;color-scheme:dark;--bg:#000;--pan:#1c1c1e;--in:#2e2e32;--ink:#fff;--dim:#a0a0a8;--line:#38383c;--thumb:#636368;--glass:rgba(44,44,48,.68);--edge:rgba(255,255,255,.14);--m:#4ea3ff;--f:#ff6f91;--n:#a0a0a8;--act:var(--pri);--bad:#ff6b63;--ok:#34d158;--yb:#12351d;--xb:#431a1a;--ease:cubic-bezier(.32,.72,0,1);--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Noto Sans TC",system-ui,sans-serif}
-:root[data-m=light]{color-scheme:light;--bg:#f2f2f7;--pan:#fff;--in:#e6e6eb;--ink:#000;--dim:#66666c;--line:#dcdce0;--thumb:#fff;--glass:rgba(255,255,255,.72);--edge:rgba(255,255,255,.9);--m:#0068d6;--f:#d02555;--n:#66666c;--bad:#c9271e;--ok:#1c7c36;--yb:#dff5e5;--xb:#fde3e1}
+:root{--pri:#0a84ff;--go:#0071e3;--on:#fff;color-scheme:dark;--bg:#000;--pan:#1c1c1e;--in:#2e2e32;--ink:#fff;--dim:#a0a0a8;--line:#38383c;--thumb:#636368;--glass:rgba(44,44,48,.68);--navg:rgba(70,70,78,.22);--edge:rgba(255,255,255,.14);--m:#4ea3ff;--f:#ff6f91;--n:#a0a0a8;--act:var(--pri);--bad:#ff6b63;--ok:#34d158;--yb:#12351d;--xb:#431a1a;--ease:cubic-bezier(.32,.72,0,1);--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Noto Sans TC",system-ui,sans-serif}
+:root[data-m=light]{color-scheme:light;--bg:#f2f2f7;--pan:#fff;--in:#e6e6eb;--ink:#000;--dim:#66666c;--line:#dcdce0;--thumb:#fff;--glass:rgba(255,255,255,.72);--navg:rgba(255,255,255,.28);--edge:rgba(255,255,255,.9);--m:#0068d6;--f:#d02555;--n:#66666c;--bad:#c9271e;--ok:#1c7c36;--yb:#dff5e5;--xb:#fde3e1}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 var(--font);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;overflow-x:clip;padding-bottom:calc(116px + env(safe-area-inset-bottom,0px))}
 body.full{padding-bottom:24px}body.full nav{display:none}
@@ -84,7 +84,7 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 #q{background:var(--pan);border-radius:25px;margin-top:2px}
 /* 分頁列 */
 nav{position:fixed;inset:auto 16px calc(14px + env(safe-area-inset-bottom,0px));margin:auto;max-width:440px;background:var(--glass);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);border-radius:34px;display:flex;padding:5px;gap:2px;z-index:4;box-shadow:0 10px 34px rgba(0,0,0,.2),inset 0 0 0 .5px var(--edge)}
-nav button{flex:1;min-height:56px;background:none;color:var(--ink);font-size:11px;font-weight:500;line-height:1.2;padding:4px 0;display:grid;justify-items:center;align-content:center;gap:3px;border-radius:29px;position:relative;transition:color .2s}nav svg{width:25px;height:25px}nav [aria-current]{color:var(--pri);font-weight:600}
+nav{background:var(--navg)!important;-webkit-backdrop-filter:blur(12px) saturate(170%) brightness(1.05)!important;backdrop-filter:blur(12px) saturate(170%) brightness(1.05)!important;box-shadow:0 8px 30px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(255,255,255,.08),inset 0 0 0 .5px rgba(255,255,255,.22)!important}nav button{flex:1;min-height:56px;background:none;color:var(--ink);font-size:11px;font-weight:500;line-height:1.2;padding:4px 0;display:grid;justify-items:center;align-content:center;gap:3px;border-radius:29px;position:relative;transition:color .2s}nav svg{width:25px;height:25px}nav [aria-current]{color:var(--pri);font-weight:600}
 nav::before{content:'';position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 18px)/5);border-radius:29px;background:color-mix(in srgb,var(--ink) 10%,transparent);transform:translateX(calc(var(--p,0)*(100% + 2px)));transition:transform .36s var(--ease)}nav.drag::before{transition:none}
 #app.mv,#side{will-change:transform}#app.sl,#side.sl{transition:transform .28s cubic-bezier(.2,.8,.2,1)}#side{position:fixed;inset:0;overflow:hidden;pointer-events:none;background:var(--bg)}
 #note{position:fixed;left:24px;right:24px;bottom:calc(100px + env(safe-area-inset-bottom,0px));margin:auto;width:fit-content;max-width:min(440px,calc(100% - 48px));background:var(--glass);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);color:var(--ink);border-radius:24px;padding:12px 20px;font-size:15px;font-weight:500;z-index:5;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.2),inset 0 0 0 .5px var(--edge)}#note:empty{display:none}
@@ -6516,7 +6516,7 @@ imp(){
   <div id="rest" ${S.tx.trim()?'hidden':''}><h2>每日一字</h2><div class="sign"><div class="in" style="min-height:0"><span class="big" lang="fr">${fullH(w)}</span><span class="zh">${esc(w.zh)}</span><div class="row" style="margin-top:8px">${duo(full(w),'聽發音')}${B('word','看內容',w.id,'sl','style="min-height:44px;font-size:15px"')}</div></div></div>
   <h2>加入單字</h2>${grp(nr('pic','cam','拍照匯入')+nr('txt','file','檔案匯入')+nr('paste','sort','貼上多個單字')+nr('edit','plus','自己填寫')+nr('to','book','加到','',esc(sname(S.to))))}
   ${rec.length?`<h2>最近加入</h2><ul class="ls">${rec.map(w=>row(w)).join('')}</ul>`:''}
-  <h2>瀏覽</h2>${grp(nr('topics','words','依主題找','',DTOP.length+' 個主題')+nr('deck','target','最常用的 100 字','r:0'))}
+  
   <p class="foot">收錄約三十萬個法文字，其中 ${(BASE.length+DICT.length).toLocaleString()} 字有中文、例句和發音。</p></div>`},
 exp(){
   const o=[['rec','推薦（還沒學的）'],['all','全部單字'],...TOP.map(t=>['t:'+t,t]),['dict','整本字典'],...DTOP.map(t=>['x:'+t,'字典：'+t])];
